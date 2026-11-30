@@ -1,5 +1,14 @@
 # Changelog
 
+## TrackPro V2 2.26.326 - 2026-11-29 (beta)
+
+For supervised testing. Includes everything in beta 2.26.325 and stable 2.26.324. Blip v0.303.
+
+- Blip v0.303 & BLIP APEX 9.1M Pro (`coaching_student_v2`): connects TrackPro's PC coaching student to the live `BLIP APEX 9.1M Pro` multi-head model (`run_id = 329`, `-11.4%` lower corner time error, `-22.7%` lower fast-driver error, `2.06x` fewer false alarms, 10-class physical root-cause diagnosis, and calibrated confidence) with a 1.83x faster 4x2 register-tiled CPU inference kernel (`~1.32s/corner`, bit-identical parity), automatic legacy `v1` fallback, worker model preservation, complete 18-field `coach.brainwhy` logging, and isolated `v1`/`v2` staged server canaries.
+- Blip v0.303, Wave-2 Pro Physics Drills, Closed-Loop Follow-Up & AC/ACC Brain Parity: feeds BLIP APEX root causes and calibrated confidence into Wave-2 60Hz Pro physics drills (trail-brake yaw rotation, friction-circle blending, threshold cadence braking, weight-transfer maintenance throttle), tighter `0.08s` high-confidence Pro brain lap calls, closed-loop post-corner cue follow-up verification, and Assetto Corsa / ACC Brain parity alongside iRacing.
+- 1,209 Eye-Verified Visual Track Anchors & Redesigned Brake Approach HUD: ships 1,209 eye-verified trackside boards, cones, kerbs, and visual markers across 30 road circuits, and redesigns the Brake Approach HUD with reference brake pressure, direct Blip reference sync, and a stale Last Corner readout fix.
+- Multi-Class DriverV3 Core Runtime: adds decoupled universal recurrent `DriverV3` inference support in `trackpro-core` alongside the 100% real-data multi-car/multi-track training pipeline.
+
 ## TrackPro V2 2.26.325 - 2026-11-27 (beta)
 
 For supervised testing. Includes everything in stable 2.26.324. Blip v0.302.
