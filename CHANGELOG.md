@@ -1,5 +1,14 @@
 # Changelog
 
+## TrackPro V2 2.26.327 - 2026-11-30 (beta)
+
+For supervised testing. Includes everything in beta 2.26.326, beta 2.26.325, and stable 2.26.324. Blip v0.303.
+
+- IL-2 Sturmovik: Great Battles Native Motion & Flight Haptics: adds full native dual-stream 50 Hz UDP telemetry support (`motiondevice` + `telemetrydevice` on UDP 34381) directly inside TrackPro Core so pilots get full motion platform cues, actuator haptics, and bass shaker effects without SimHub or external middleware.
+- Zero-Setup `startup.cfg` Auto-Configuration & Coexistence: automatically locates Steam and standalone IL-2 installs at startup and after IL-2 closes (never while `Il-2.exe` is running), backs up `data\startup.cfg`, enables both 50 Hz UDP feeds, coexists cleanly with SimShaker/SRS/TelemFFB via `addr1` chaining, and supports live split-port fallback when IL-2 is already running.
+- Combat Hits, Ordnance & Grass Airfield Feel: drives WWII warbird piston/jet RPM and firing-order engine rumble, native IL-2 stall buffet, gunfire recoil, gear/flap clunks, touchdowns, smooth strut-load liftoff fade, real concrete-vs-grass airfield surface roughness from 50 Hz wheel pressure (suppressing parked headwind rumble while keeping slow tailwind taxiing alive), and discrete combat hits, flak/damage, bomb drops, and rocket launches across both motion actuators and bass shakers (`Impact / Collision`).
+- Safety Self-Checks, Haptics Honesty & Console Mode: wires `BankSignCheck` + `PitchSignCheck` safety parking, updates the Haptics page support matrix (with Spanish translations), keeps flight frames out of racing laps/coach/spotter, and adds IL-2 to Ambient window tracking and Console Mode.
+
 ## TrackPro V2 2.26.326 - 2026-11-29 (beta)
 
 For supervised testing. Includes everything in beta 2.26.325 and stable 2.26.324. Blip v0.303.
