@@ -1,5 +1,13 @@
 # Changelog
 
+## TrackPro V2 2.26.329 - 2026-12-02 (stable)
+
+Stable release carrying everything since 2.26.324 (betas 2.26.325, 2.26.326, 2.26.327, and 2.26.328) plus Blip v0.305, Blip GO ($9/mo) storefront visibility, one-click Blip defaults reset, and live Stripe webhook reliability fixes. Blip v0.305.
+
+- Blip GO ($9/mo) Storefront Visibility & Billing Reliability: surfaces Blip GO ($9/mo unlimited automatic radio coaching — listen-only, no two-way conversation, no Coach chat, and no Setup Shop) clearly alongside the Starter free trial on Home, the Blip page, onboarding, and Account billing, and hardens `stripe-webhook` and `stripe-sync-subscription` so inactive creator-conversion tables never cause HTTP 500 retries while preserving strict error reporting once installed.
+- Blip v0.305 Optimal Practice Defaults & One-Click Reset to Defaults: keeps every-corner Practice Lap Guide + 5 fixes/lap + after-corner coaching on by default, adds a one-click **Reset to defaults** control in Blip Settings that immediately restores Blip's coaching mode, talk level, all 10 callout switches, recorded corner calls, reference mode, cue lead bias, and mid-session silences live (without touching your headset, PTT key, voice, volume, Spotter, or privacy), and updates talk-time copy to accurately note that automatic coaching calls and the Lap Guide never count against monthly talk time.
+- Everything from Betas 2.26.325–2.26.328 Promoted to Stable: BLIP APEX 9.1M Pro (`coaching_student_v2`, `run_id = 329`) neural root-cause diagnosis on PC with 1.83x faster tiled CPU kernel, zero-cost deep car-balance coaching (exit oversteer, front-wash scrub, hot entry) & full 6-voice clip parity across Wave-2 follow-ups, all 7 active 60 Hz physics drills, and BLIP APEX hints, safe 15-minute parked/sim-quit Realtime idle disconnect, always-current updater with 12-hour snooze and legacy dismissal reset, fluid window sizing & taskbar/DPI clamping, 1,209 eye-verified visual track anchors across 30 circuits, redesigned Brake Approach HUD, native IL-2 Sturmovik motion & flight haptics, and strictly employee-gated TrackPro OS provisioning with zero effect on customer PCs.
+
 ## TrackPro V2 2.26.328 - 2026-12-01 (beta)
 
 For supervised testing. Includes everything in beta 2.26.327, beta 2.26.326, beta 2.26.325, and stable 2.26.324. Blip v0.304.
