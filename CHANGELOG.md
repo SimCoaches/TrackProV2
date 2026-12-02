@@ -1,5 +1,13 @@
 # Changelog
 
+## TrackPro V2 2.26.330 - 2026-12-02 (stable)
+
+Stable release upgrading Blip's corner-by-corner Lap Guide coaching with intentional post-corner exit yield, deeper progressive HOW/WHY coaching, anti-nag cooldowns, immediate positive & negative exit reinforcement, and brake-mark-to-trail-brake layering across all 6 voices at zero voice cost. Blip v0.306.
+
+- Lap Guide Post-Corner Yield & Immediate Exit Reinforcement (Blip v0.306): unlocks full post-corner coaching, positive reinforcement ("Turn 7 — nailed that one. Two tenths quicker."), partial-progress encouragement, and concrete WHY diagnoses across both default Automatic + Chatty and explicit Lap Guide mode; holds the next corner's routine call briefly at corner exit (never inside chicanes, flat kinks, or resting corners) and intentionally skips the immediate next routine target on tight/medium straights whenever Blip needs that stretch to explain the corner you just exited.
+- Progressive Deep Coaching & Anti-Nag Cooldowns (Blip v0.306): replaces flat surface repeats with 3-stage coaching progression on repeating corner faults (Depth 0 concrete WHAT + WHY → Depth 1 deeper EYES / FEEL / HOW angle → 3-lap anti-nag cooldown → Depth 2 step-before / fixed-point check-in), while resetting immediately on genuine improvement or when a new fault becomes primary (with lift-vs-brake honesty and Wave-2 cooldown coordination).
+- Brake-Mark-Nailed → Next-Layer Trail-Brake Progression (Blip v0.306): once you nail a corner's brake marker within target tolerance (`±10 m`) and still leave time on trail-braking, Blip validates the mark and layers the next skill both after exit ("Good brake mark. Still 2 tenths left. Trail brake longer into the apex." / "Trail brake lighter and release sooner.") and on the next approach ("Turn 7. Brake right at the 3 cone. Trail brake longer/lighter into the apex."), backed by 462 newly rendered 6-voice local stitched clips (`$0` voice cost, available in Blip GO too).
+
 ## TrackPro V2 2.26.329 - 2026-12-02 (stable)
 
 Stable release carrying everything since 2.26.324 (betas 2.26.325, 2.26.326, 2.26.327, and 2.26.328) plus Blip v0.305, Blip GO ($9/mo) storefront visibility, one-click Blip defaults reset, and live Stripe webhook reliability fixes. Blip v0.305.
