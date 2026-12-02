@@ -1,5 +1,14 @@
 # Changelog
 
+## TrackPro V2 2.26.331 - 2026-12-02 (beta)
+
+For supervised testing. Includes everything in stable 2.26.330 (Blip v0.306) plus faster, safer installs and upgrades, automatic `%TEMP%` updater cleanup, and a smaller, LTO-optimized desktop binary. Blip v0.306.
+
+- Fast, Targeted Legacy Installer Cleanup (`revision 2`): narrows stale-installer scanning from recursing across the entire user profile down to shallow roots plus depth-3 `Downloads`, `Desktop`, and `Documents` (skipping `node_modules` and hidden dot-folders, completing in under 100 ms), catches browser-duplicated installer files (`...x64-setup (1).exe`) and `.msi` installers, stops terminating unrelated system `ffmpeg` processes during install, and skips the 2-second handle-release wait when no legacy TrackPro process was running.
+- Sub-Millisecond Visual C++ Runtime Check & Faster Pedal Filter Bind: checks the 64-bit Visual C++ 14.x (`>= 14.44`) registry keys directly in NSIS before spawning PowerShell, and scopes Sim Coaches HID pedal binding to `HIDClass` instead of enumerating every Windows PnP device.
+- Automatic Stale Updater Temp Cleanup: prunes already-installed and superseded `%TEMP%\TrackPro-*-updater-*` staging folders (~150 MB each) in the background on startup while keeping newer pending or failed downloads intact for support diagnostics.
+- Smaller, Faster Release Binary: enables `opt-level = 3`, thin LTO, and symbol stripping on `trackpro-ui.exe` (matching `trackpro-core.exe`) for smaller downloads and faster startup.
+
 ## TrackPro V2 2.26.330 - 2026-12-02 (stable)
 
 Stable release upgrading Blip's corner-by-corner Lap Guide coaching with intentional post-corner exit yield, deeper progressive HOW/WHY coaching, anti-nag cooldowns, immediate positive & negative exit reinforcement, and brake-mark-to-trail-brake layering across all 6 voices at zero voice cost. Blip v0.306.
