@@ -1,5 +1,14 @@
 # Changelog
 
+## TrackPro V2 2.26.328 - 2026-12-01 (beta)
+
+For supervised testing. Includes everything in beta 2.26.327, beta 2.26.326, beta 2.26.325, and stable 2.26.324. Blip v0.304.
+
+- Deep Car-Balance Coaching at Zero Voice Cost (Blip v0.304): unblocks clean-corner exit oversteer, front-wash steering scrub, and hot-entry diagnostics in live post-corner coaching using pre-recorded 6-voice clips (with oval exclusion, 2.5 s anomaly cap, exit-phase honesty, and concise Balanced/Quiet phrasing).
+- Zero-Cost Wave-2, Active Drill & BLIP APEX Voice Delivery (Blip v0.304): renders and pre-warms all 6 stock voices for Wave-2 closed-loop follow-ups, all 7 Wave-1/Wave-2 active physics drill verdicts and mastery celebrations, and high-confidence BLIP APEX 9.1M Pro neural root-cause hints on the 4 ms local stitcher; lifts Wave-2 60 Hz technique coaching to 1/lap with single-1x resilience, wires BLIP APEX root causes into Focus secondary-angle selection, closes hidden background TTS render leaks, routes `lap_guide_fade_notice` cleanly through the guided cache, and adds safe 15-minute parked/sim-quit idle Realtime teardown with automatic track-rollout reconnect.
+- TrackPro OS Provisioning & Zero-Touch Rig Commissioning (Employee-Gated): adds the full video-game TrackPro OS arcade shell (Quick Rig Drawer, Driver Profiles, Center-Monitor Lock, Stuck-Game Escape, LAN Phone Remote, Blip Character Deck, Pit-Wall Telemetry, multi-monitor blackout curtains, reversible Windows Arcade Shield, racing/flight hardware blueprints, all-sim calibration, and EDID monitor angle sync), strictly gated behind the employee-only Operations tab with zero impact on existing customers.
+- Windows USB Startup & Port Reliability Hardening: adds USB hub/port reliability diagnostics, selective-suspend/power-saving hardening, and peripheral startup recovery controls.
+
 ## TrackPro V2 2.26.327 - 2026-11-30 (beta)
 
 For supervised testing. Includes everything in beta 2.26.326, beta 2.26.325, and stable 2.26.324. Blip v0.303.
