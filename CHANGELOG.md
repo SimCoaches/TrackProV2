@@ -1,5 +1,14 @@
 # Changelog
 
+## TrackPro V2 2.26.332 - 2026-12-02 (beta)
+
+For supervised testing. Upgrades Blip to **Blip v0.307** with Corner-Physics Priority, Phase-Loss Attribution, Brake-Shape Coaching, and **OTA Remote Blip Tuning Policy** so coaching thresholds, rankings, and live directives can ship within 5 minutes without a desktop app update. Includes everything in beta 2.26.331 and stable 2.26.330. Blip v0.307.
+
+- Corner-Physics Priority & Phase-Loss Attribution (Blip v0.307): stops parroting naive "brake 5 meters later" on corners where being the latest braker is actually slower; classifies every corner from track map + reference geometry (`exit_priority` onto long straights, `chicane_entry`, `momentum_sweeper`, `heavy_stop`, `standard`), splits corner time loss into entry vs. exit + straight carry (`entryPhaseSec` / `exitPhaseSec` / `exitRunSec`), retires noisy `5 m` early-brake calls (`>= 10 m` spoken floor), and pivots spoken coaching to the real speed unlock (exit priority, chicane setup, or momentum roll speed) consistently across Focus, Verdicts, After-Corner Debriefs, Lap Guide, and Predictive Coach.
+- 60 Hz Brake-Shape Coaching (Blip v0.307): measures initial brake ramp-in speed (`brakeRampSec`) and mid-zone pedal re-presses (`brakeRePressCount`) at 60 Hz to catch double-pumping and timid brake ramp-in before ever asking for a deeper brake marker, backed by 132 newly rendered 6-voice local stitched clips (`$0` voice cost, available in full Blip and Blip GO).
+- OTA Remote Blip Tuning Policy (5-Min Live Updates): adds a fail-open, strictly bounded live policy layer (`public.blip_remote_policy` + automatic versioned rollback history) synced every 5 minutes by the desktop app (24-hour offline cache with clock-skew guard) and every 60 seconds by `ai-coach-realtime-token` and `ai-coach-voice` (version-gated via `app_version`, prompt-cache safe) so corner-physics thresholds, brake-shape sensitivity, early-brake minimums, focus loss floors, fault rank offsets, fleet demotions, callout caps, and live coaching directives can ship live without cutting a new installer.
+- Quiet-Lap Deadlock Fix: fixes a quiet-lap state guard so asking Blip for a quiet lap in Lap Guide mode reliably silences both routine guide calls and focus calls for the lap and resumes cleanly on the next lap.
+
 ## TrackPro V2 2.26.331 - 2026-12-02 (beta)
 
 For supervised testing. Includes everything in stable 2.26.330 (Blip v0.306) plus faster, safer installs and upgrades, automatic `%TEMP%` updater cleanup, and a smaller, LTO-optimized desktop binary. Blip v0.306.
