@@ -1,5 +1,14 @@
 # Changelog
 
+## TrackPro V2 2.26.333 - 2026-12-02 (beta)
+
+For supervised testing. Delivers a comprehensive **Motion physics, crest-feel & fault-reliability overhaul**, a full-stack **Bass-Shaker Haptics Mono channel-routing & DSP upgrade**, and **live OTA Blip tuning version display & report attribution**. Includes everything in beta 2.26.332, beta 2.26.331, and stable 2.26.330. Blip v0.307.
+
+- Motion Elevation, Crest Unloading & Fault-Reliability Overhaul: adds a dedicated Crest Engine (`crest.rs`) for realistic light/weightless feel over hilltops and crests without eroding elevation travel; cleanly separates elevation travel, suspension travel, and planar actuator haptics so road/kerb detail never causes rail twist or spurious velocity/over-travel shutdowns; fixes longitudinal/lateral gravity leak; hardens motion controller fault handling; and improves rFactor 2 / Le Mans Ultimate and BeamNG motion telemetry.
+- Haptics Mono Physical Output Picker & Multichannel Audio Routing: adds a top-level **Mono output channels** picker right in Shaker Setup (`Both (1 + 2)`, `All outputs`, individual `Out 1`–`Out 8`, and `+ More outputs`), widens Core streams dynamically (`required_channels`) and WASAPI Exclusive multichannel negotiation (`16/8/6/4/2`) without tearing down already-wide streams, enables `Test output N` / `Pulse` on disabled jacks so you can locate your shaker before activating it, mirrors 1-ch multi-amp devices across stereo L+R, clears stale effect-split masks when switching to or re-enabling Mono, and warns clearly if Windows opened fewer channels than your active outputs.
+- Haptics DSP, Headroom & Preset Polish: fixes the silent `"Impact / Collision"` Test button in Refined/Optimized mixes; applies Refined mode's 1.5x RPM Buzz harmonic lock across startup restore, car-profile switches, Blip controls, and rig imports; fixes `DownshiftRevMatch` RPM-catch scaling; adds smooth Custom-zone `Lateral Load` lean (respecting effect routes) and faster 100 ms post-kerb suspension recovery; calibrates the Signal Headroom meter for Refined mode's 100% linear event stroke; skips multi-shaker Mono trims for ButtKicker Gamer and 1-output Mono setups; explains locked Refined frequency controls; and adds ATS/ETS2 (`scs`) telemetry support honesty.
+- Live OTA Blip Tuning Badge & Report Attribution: surfaces the live OTA Blip tuning version (`Blip v0.307 · OTA #N`) in-app and attaches it to coach diagnostics and reports automatically whenever live remote tuning is active.
+
 ## TrackPro V2 2.26.332 - 2026-12-02 (beta)
 
 For supervised testing. Upgrades Blip to **Blip v0.307** with Corner-Physics Priority, Phase-Loss Attribution, Brake-Shape Coaching, and **OTA Remote Blip Tuning Policy** so coaching thresholds, rankings, and live directives can ship within 5 minutes without a desktop app update. Includes everything in beta 2.26.331 and stable 2.26.330. Blip v0.307.
