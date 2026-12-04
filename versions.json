@@ -1,56 +1,210 @@
 {
   "_readme": "Curated per-version status shown in TrackPro's in-app Beta Channel version list (Settings). Statuses: 'recommended' | 'testing' | 'buggy'. Defaults when a version is absent here: stable releases show 'recommended', pre-releases show 'testing'. Add an entry to override — e.g. mark a beta 'buggy' the moment a field report confirms a real problem, with a short honest note. Synced to the public repo by scripts/publish-update-release.ps1 on every publish; the app fetches it raw from the public repo's main branch.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "versions": {
-    "2.26.334": { "status": "testing", "note": "Beta release (Blip v0.307): overhauls Simagic Pedal Haptics (P-HPR / GT / Neo priority-tiered arbitration with pulse-trough ownership, 13 distinct tactile signatures including hydraulic ABS, wheel-hop Lockup, native/derived TC, two-stage Rev Match, load-scaled Gear Shift, sim-calibrated Suspension, and redline RPM warning, linear vs. ERM motor drive curves, authentic per-effect HID Play previews with universal E-Stop abort, one-click Feel Presets, per-pedal Motor selector, and Simagic/Fanatec Rescan) and Ambient Lighting (hardware brightness dimming + normalized dark-noise-safe chromaticity so whole-light Govee LAN H6056/H6047 kits dim cleanly down to 1% in shadows/tunnels/night without relay flapping, asymmetric fast-darken smoothing, 120 ms dark-end pacing, dual-band road/sky 3-minute SceneLevel shadows with 3 s sun lift & 18-24 s glare decay, 4K HDR 2x2 sub-grid tone-mapping, and upgraded automatic cockpit cropping that keeps smooth 4K asphalt while excluding virtual mirrors, charcoal pillars, hood shadow sweeps, night headlight cones, and twilight erosion). Includes everything in beta 2.26.333, beta 2.26.332, beta 2.26.331, and stable 2.26.330. Checked with 29 Core + 15 UI pedal haptics tests, 166 Core + 73 UI ambient tests, 2-round adversarial reviews PASS, blip-tests --beta-check READY, release asset & localized installer guards, and EV-signed installer; physical-rig pedal haptics, Govee 4K HDR ambient, motion/shaker, headset, and installed upgrade checks pending." },
-    "2.26.333": { "status": "testing", "note": "Beta release (Blip v0.307): delivers the Motion physics, Crest Engine (weightless feel over crests), elevation/suspension/planar-haptics separation, gravity-leak & fault-reliability overhaul (plus rF2/LMU & BeamNG telemetry upgrades); full Bass-Shaker Haptics Mono physical output channel selector in Setup (Out 1-8, Both 1+2, + More outputs, disabled-jack probing, dynamic Core/WASAPI Exclusive multichannel width, stale split-mask clearing, unreachable-channel alerts, fixed Impact/Collision test in Refined/Optimized, consistent 1.5x Refined RPM Buzz voicing, DownshiftRevMatch scaling, Custom-zone lateral lean, 100ms post-kerb suspension recovery, accurate Refined 100% Signal Headroom, and ATS/ETS2 telemetry honesty); and live OTA Blip tuning version display & report attribution. Includes everything in beta 2.26.332, beta 2.26.331, and stable 2.26.330. Checked with 723 motion + 408 haptics Rust tests, 98 integration tests, 446 UI haptics + 65 UI motion tests, 3-round adversarial reviews PASS, blip-tests --beta-check READY, and EV-signed installer; physical rig motion/shaker feel and installed upgrade checks pending." },
-    "2.26.332": { "status": "testing", "note": "Beta release (Blip v0.307): adds Corner-Physics Priority, Entry-vs-Exit Phase-Loss Attribution, 60 Hz Brake-Shape Coaching (retiring 'brake 5m later', catching double-pumping and timid ramp-in, and pivoting chicane/exit-priority/momentum corners onto real speed unlocks with 132 newly rendered 6-voice $0 stitched clips for Blip and Blip GO), plus OTA Remote Blip Tuning Policy (5-minute desktop sync + 60-second server prompt directives with version gating, strict bounds, and 1-query rollback so Blip tuning ships without an app update) and a quiet-lap guide fix. Includes everything in beta 2.26.331 and stable 2.26.330. Checked with 12,434 coach tests, 2,447 spotter tests, production replays, 14 whole-coach replays, 3-round adversarial reviews (0 High/Medium), blip-tests --beta-check READY, live Supabase migrations & Edge Functions, and EV-signed installer; live physical-rig Blip v0.307 ear check pending." },
-    "2.26.331": { "status": "testing", "note": "Beta release (Blip v0.306): includes everything in stable 2.26.330 plus faster, cleaner installs and upgrades (targeted <100 ms legacy cleanup revision 2 without killing unrelated ffmpeg, <1 ms NSIS VC++ registry fast-path, HIDClass-scoped pedal filter bind, automatic startup pruning of stale ~150 MB updater temp folders, and thin-LTO + stripped trackpro-ui.exe for a smaller installer). Checked with 7/7 Tauri install_health tests, 10/10 HidHide + 23/23 legacy cleanup tests, 4/4 localized installer guards, blip-tests --beta-check READY, and EV-signed installer; installed upgrade check and live physical-rig Blip v0.306 ear check pending." },
-    "2.26.330": { "status": "recommended", "note": "Current stable release (Blip v0.306): upgrades corner-by-corner Lap Guide coaching with intentional post-corner exit yield (holding briefly at exit and skipping the immediate next routine corner on tight/medium straights when Blip needs to explain the corner you just exited), immediate post-corner positive and negative reinforcement across both Automatic + Chatty and explicit Lap Guide mode, 3-stage progressive coaching depth (WHAT+WHY -> deeper EYES/FEEL/HOW -> 3-lap anti-nag cooldown -> final step-before check-in, resetting immediately on improvements or fault shifts), and brake-mark-nailed -> trail-brake longer/lighter layering backed by 462 newly rendered 6-voice $0 stitched clips (Blip and Blip GO). Includes everything from 2.26.329. Checked with 12,410 coach tests, 2,447 spotter tests, production replays, 14 whole-coach replays (0 worse, 5 better vs 2.26.329), independent adversarial review, blip-tests --beta-check READY, and EV-signed installer; live physical-rig ear check pending." },
-    "2.26.329": { "status": "recommended", "note": "Previous stable release (2026-12-02), replaced by 2.26.330. Blip v0.305: promoted BLIP APEX 9.1M Pro neural coaching on PC (coaching_student_v2, run_id 329), zero-cost 6-voice deep car-balance coaching & Wave-2 60Hz physics drills, 1,209 eye-verified visual track anchors, redesigned Brake Approach HUD, always-current updater, fluid window sizing, native IL-2 Sturmovik motion & flight haptics, Blip GO ($9/mo) storefront visibility, one-click Reset to defaults in Blip Settings, hardened Stripe webhooks, and strictly employee-gated TrackPro OS isolation." },
-    "2.26.328": { "status": "testing", "note": "Blip v0.304 beta: unblocks clean-corner car-balance coaching (exit oversteer, front-wash steering scrub, hot entry) at $0 across all 6 stock voices; renders and pre-warms 6-voice pre-recorded clips for Wave-2 closed-loop follow-ups, all 7 active physics drills, mastery celebrations, and BLIP APEX 9.1M Pro neural root-cause hints (366/366 CDN clips verified, 0% clipping); lifts Wave-2 60Hz technique cadence to 1/lap with single-1x resilience; wires BLIP APEX root causes into Focus secondary-angle promotion; closes background TTS render leaks and lap_guide_fade_notice refusals; adds safe 15-minute parked/sim-quit Realtime idle disconnect; and includes employee-gated TrackPro OS commissioning and Windows USB startup/port reliability hardening. Checked with 12,398 coach tests, 2,447 spotter tests, live brain-registry, blip-tests --beta-check READY against 2.26.326, and EV-signed installer build; live physical-rig ear check pending." },
-    "2.26.327": { "status": "testing", "note": "IL-2 Sturmovik: Great Battles native motion & flight haptics beta (no SimHub required): auto-configures data\\startup.cfg for both 50 Hz UDP streams (coexisting with SimShaker/SRS/TelemFFB via addr1 chaining), drives full flight motion cues plus actuator & bass-shaker effects (warbird piston/jet RPM & firing-order rumble, native stall buffet, gunfire recoil, gear/flap clunks, touchdowns, dynamic concrete-vs-grass airfield roughness with headwind suppression, and combat hits, flak damage, bomb drops, and rocket launches), with Bank/Pitch safety self-checks and Console Mode support. Includes everything in 2.26.326 (Blip v0.303 / BLIP APEX 9.1M Pro), 2.26.325, and 2.26.324. Checked with 254 Rust Core tests, 85 targeted UI/i18n tests, and blip-tests --beta-check READY; live in-sim IL-2 flight check pending." },
-    "2.26.326": { "status": "testing", "note": "Blip v0.303 beta: live BLIP APEX 9.1M Pro (coaching_student_v2, run_id 329) on PC with 10-class root-cause diagnosis, calibrated confidence, 1.83x faster 4x2 tiled CPU kernel (~1.32s/corner), resilient v1 fallback, and isolated v1/v2 canaries; Wave-2 Pro 60Hz physics drills, closed-loop cue follow-up, and AC/ACC Brain parity; 1,209 eye-verified track visual anchors across 30 road circuits; redesigned Brake Approach HUD (reference brake pressure + Blip reference sync + stale Last Corner fix); and multi-class DriverV3 core runtime. Checked with 12,388 coach tests, 2,446 spotter tests, blip-tests --beta-check READY against 2.26.325, and exact BLIP APEX parity; live rig ear/timing and installed upgrade checks pending." },
-    "2.26.325": { "status": "testing", "note": "Blip v0.302 beta: simplified 4-card Blip Settings ('Ask only' mode) & deduplicated Blip Home, always-current channel updater (no chained updates) with 12h 'Remind me later' snooze, fluid 640x440 window sizing & Windows taskbar/DPI clamping with auto-compact sidebar and viewport-safe modals, 140 new verified track visual anchors, Setup Shop telemetry-guided donor scoring, and Blip Driver high-speed cornering updates. Supervised testing; multi-monitor DPI/taskbar, installed upgrade, and live rig checks pending." },
-    "2.26.324": { "status": "recommended", "note": "Previous stable release (2026-11-27), replaced by 2.26.329. Blip v0.301: Blip GO ($9/mo unlimited automatic radio coaching), hard zero-leak proactive voice (routine coaching & 100,000+ rich post-corner wrap-ups stitched locally at $0 across all 6 stock voices; Realtime reserved for conversation), Wave 1-3 60Hz Technique Profile & Incident Autopsy, Spotter slow-down/course-cut time penalty fix (iRacing + AC1), complete Spotter/Blip zero-overlap split, natural 1.0x pitch & overlap fix, explicit mph/kph spoken speed units, countdown brake cones, Setup Shop v4 & Blip lap evidence, and 305 eye-checked track visual references across 11 circuits." },
-    "2.26.323": { "status": "testing", "note": "Blip v0.300 beta: Wave 2 & Wave 3 Persistent Sim + Real Car Driver Technique Profile, 60Hz real-time technique recognition, 60Hz Incident & Mistake Root-Cause Autopsy Engine, skill-tier adaptive coaching (live Blip & Blip GO), longitudinal day/month/year progression & Coach/Brain UI card, 100% 6-voice stock clip parity, Setup Shop v4 GPU surrogates, and Blip Driving post-catch stability. Checked with 12,229 coach tests, 2,441 spotter tests, and 14 whole-coach replays (beta-check READY); live rig check pending." },
-    "2.26.322": { "status": "testing", "note": "Blip v0.299 beta: Blip GO ($9/mo) listen-only radio tier, Wave 1 Advanced Technique Training 60Hz drills, WHY loss explanations, Stock-6 OpenAI voice standardization, Blip Driving RL v2 & steering/grip physics upgrades, and Setup Shop symmetric coupled solver & 107-car tech audit. Includes everything in 2.26.321 and 2.26.320. Supervised beta testing." },
-    "2.26.321": { "status": "testing", "note": "Blip v0.298 beta: unified Lap Guide before-and-after HOW coaching with 60+ natural debrief variations, straight-line WHY+HOW technique teaching and 2-corner habit detection, humanized focus verdicts, 5 pre-corner fixes/lap in Chatty, and Blip Brain focus_pick Lap-2 fix. Includes everything in 2.26.320. Supervised testing; 12,215 coach tests, 2,628 spotter tests, and 14 recorded-session replays (130/130 bars, 109/109 scenarios) passed; live rig ear check pending." },
-    "2.26.320": { "status": "recommended", "note": "Previous stable release (2026-11-25), replaced by 2.26.324. Setup Shop Driving Style upfront (Safe/Balanced/Pointy/My driving from Lap 1), fuel/ride-height compliance and high-speed gearing/aero fixes, Blip one-voice routing and braking/light-tap fixes, verifiable outcome loop, Chase Session Optimal with Fresh Reset, Haptics multi-amp/two-shaker full strength/presets/headroom meter, Spotter practice mode, and Billing locks." },
-    "2.26.315": { "status": "recommended", "note": "Previous stable release (2026-11-22), replaced by 2.26.320. It had: Blip shared voice recordings, auto lap guide in practice, Fix this corner, force feedback for every driver, Your rig sign-up step, wet/tuned setups, League Night Season 2." },
-    "2.26.300": { "status": "recommended", "note": "Previous stable release (2026-11-14), replaced by 2.26.315. It had: clearer Blip calls one corner at a time, a setup for every car at every track, laps up to 30 minutes, fewer freezes and false crash reports, motion USB drops reported at once, VR motion compensation, wheel light shows." },
-    "2.26.266": { "status": "recommended", "note": "Previous stable release (2026-10-24), replaced by 2.26.300" },
-    "2.26.253": { "status": "testing", "note": "AI Coach v0.274: choose Blip's reference lap from his overlay, his card shows only words you heard, lap call in his own voice, trackside references only in reach of the car, haptics Test at each effect's own strength. Includes 2.26.252. Supervised testing." },
-    "2.26.252": { "status": "testing", "note": "AI Coach v0.273: choose the lap Blip coaches against, brake-board coaching, a fix after any corner that cost a tenth, track conditions on every lap, haptics RPM tables + up to 200% + a real shift thud, wheel side lights show every flag and faster traffic, Setup Shop one-click AI setup into iRacing. Includes 2.26.251. Supervised testing; haptics feel and side lights need hardware checks." },
-    "2.26.251": { "status": "testing", "note": "AI Coach v0.272: LEDs & Dash open to every driver from the left menu, wheel LEDs and dash screens go dark while the PC sleeps or shuts down, SIMDID DV480 lights in a GT layout (4 lock-up + 8 rev + 4 lock-up), no brake red on a parked car in Ambient, new Support assistant checks for pedals, devices, mic, lap saving, sim telemetry and installs. Includes 2.26.250. Supervised testing; SIMDID changes need hardware checks." },
-    "2.26.250": { "status": "testing", "note": "AI Coach v0.272: every dash flag drawn as the real flag (checkered board, meatball, blue stripe), standard serial LEDs (e.g. SIMDID DV480) driven the way those devices expect, monitor timing board keeps earlier sessions and shows the grid, Optimized seat impact and suspension refinements, Ambient guided Govee setup. Includes 2.26.249. Supervised testing; serial LEDs and flags need hardware checks." },
-    "2.26.249": { "status": "testing", "note": "AI Coach v0.272: Optimized seat haptics are the default for new profiles (per-kit frequency ranges, full-stroke hits, a real thud on gear shifts; saved profiles unchanged unless the driver takes the new feel), Spotter calls no longer shake the seat, iRacing paved runoff no longer rumbles like grass, FFB Lab takes the wheel back in place after a brief loss. Includes 2.26.248. Supervised testing; shaker feel and FFB recovery need rig checks." },
-    "2.26.248": { "status": "testing", "note": "AI Coach v0.272: Belt Tensioners and Wind Sim switched off while in testing; Blip coaches against verified trackside boards, kerbs and landmarks. Includes 2.26.247. Supervised testing; plan changes not yet run against a real charge; references cover verified corners only; live hardware, provider and upgrade checks pending." },
-    "2.26.247": { "status": "testing", "note": "AI Coach v0.271: plan cards show talk time and chat allowances, in-app plan changes with the price shown first, signed-out trial label fix, Home checklist removed, Blip lap reads, Spotter traffic/recovery fixes, Endurance overlays, pedal upgrade recovery, belt tuning, Visual C++ runtime in the installer. Includes 2.26.245. Supervised testing; plan changes not yet run against a real charge; live hardware, provider and upgrade checks pending." },
-    "2.26.245": { "status": "testing", "note": "AI Coach v0.270: measured-result coaching, slide explanations, safer voice routing, more Spotter reactions, Setup Shop history, Endurance sharing, visual streaming chat, track maps and wheel previews. Includes 2.26.244. Supervised testing only; live headset/shaker, simulator/provider and upgrade checks pending. Each setup needs exact-file garage/driving checks. Hosted activation is separate; creator conversion rewards remain inactive." },
-    "2.26.244": { "status": "testing", "note": "AI Coach v0.269: Blip race information and references, lap-time Spotter reports, guided TrackPro Studio setup, Setup Shop receipts and completed-season Race Pass results. Includes 2.26.243. Supervised testing only; live headset, simulator/provider and upgrade checks pending. Fuji correction passes recorded-session checks; three-game live acceptance remains separate. Hosted Setup Shop/streaming activation is separate." },
-    "2.26.243": { "status": "testing", "note": "AI Coach v0.268: Setup Shop, TrackPro Studio, Works Team, Endurance, Wheel Studio, Blip readiness/audio and Brake Approach. Includes 2.26.242. Supervised testing only; live hardware, provider and upgrade checks pending. Known Fuji replay issue remains open." },
-    "2.26.242": { "status": "testing", "note": "AI Coach v0.267: direct Blip requests, game chat, visor routing and parked setup for missing control mappings; Spotter audio recovery. Includes 2.26.240 and unpublished 2.26.241. Live driving, hardware and installed-app checks pending." },
-    "2.26.240": { "status": "testing", "note": "Recording audio, dash startup, session history, Settings navigation and FFB setup fixes. Includes 2.26.239; AI Coach v0.265 unchanged. Supervised testing only; physical hardware and installed-app checks pending." },
-    "2.26.239": { "status": "testing", "note": "Combined beta with AI Coach v0.265: guided laps and references, per-output haptics, Govee, brake guidance, shared maps, dial controls and community chat. Supervised testing only; headset, driving and physical hardware checks pending." },
-    "2.26.238": { "status": "testing", "note": "AI Coach v0.264: coaching data delivery status and more complete advice and practice-comparison records. Supervised testing only; live listening and driving-improvement acceptance pending." },
-    "2.26.236": { "status": "testing", "note": "AI Coach v0.263: coaching playback and later corner evidence, plus practice comparison enrollment. Supervised testing only; live headset and driving-improvement acceptance pending." },
-    "2.26.235": { "status": "testing", "note": "Buffered community voice, seat haptics and ambient lighting fixes. Supervised testing only; physical headset, shaker, Govee and installed-upgrade acceptance pending." },
-    "2.26.216": { "status": "recommended", "note": "Previous stable release (2026-10-02), replaced by 2.26.266" },
-    "2.26.196": { "status": "testing", "note": "Blip's word highlight follows Blip's voice (AI Coach v0.239): syllables counted in the audio, so it no longer falls behind on long answers; numbers and codes read as spoken; no highlight for non-English coaching. Everything in 2.26.195; supervised testing only; motion needs rig acceptance." },
-    "2.26.195": { "status": "testing", "note": "Meet Blip (AI Coach v0.238): Blip overlay and page, actions that ask first, standing orders, weekly mission; phone pairing; Spotter page and language setting; Motion split into Motion and Motion setup with a response test and quieter actuators; VR overlays add-on; smaller, faster updates. Supervised testing only; motion needs rig acceptance." },
-    "2.26.194": { "status": "testing", "note": "AI Coach demonstration candidate 6 (AI Coach v0.237): fastest-lap comparisons against every driver, anonymously, with an opt-out; beta download bar fix. Spotter voice creation waits on server setup. Includes 2.26.188 motion changes, still on validation hold; supervised testing only." },
-    "2.26.193": { "status": "testing", "note": "AI Coach demonstration candidate 5: everything in 2.26.192, coach memory live, safer Spotter Market voice installs. Spotter voice creation waits on server setup. Includes 2.26.188 motion changes, still on validation hold; supervised testing only." },
-    "2.26.192": { "status": "testing", "note": "AI Coach demonstration candidate 4: coach answer fixes, TrackPro AI setups, Spotter voice studio and lap-time clip fixes. Spotter voice creation waits on server setup. Includes 2.26.188 motion changes, still on validation hold; supervised testing only." },
-    "2.26.190": { "status": "testing", "note": "AI Coach silence-after-action and spoken volume fixes. Includes 2.26.188 motion changes, still on validation hold; supervised testing only." },
-    "2.26.189": { "status": "testing", "note": "AI Coach demonstration candidate. Includes 2.26.188 motion changes, still on validation hold; supervised testing only." },
-    "2.26.188": { "status": "testing", "note": "Validation hold - supervised testing only. Persistence and Thanos protocol corrections; physical acceptance pending." },
-    "2.26.187": { "status": "buggy", "note": "Validation hold - do not deliver. Settings recovery and controller protocol corrections pending a tested replacement." },
-    "2.26.182": { "status": "testing", "note": "Coach answer completion, Starter model parity and AC lap feedback; recorded replay and digital audio checks passed" },
-    "2.26.181": { "status": "recommended", "note": "Previous stable release (2026-09-11), replaced by 2.26.216" },
-    "2.26.180": { "status": "testing", "note": "Compact Haptics mixer and warranty shipping fixes; installed-app and physical rig checks pending" },
-    "2.26.179": { "status": "testing", "note": "OpenAI Coach delivery and gentler audio; headset and live driving validation pending" },
-    "2.26.178": { "status": "testing", "note": "Omega motion profiles and Thanos recovery; physical rig validation pending" },
-    "2.26.110": { "status": "buggy", "note": "Freeze reports on some machines; superseded" }
+    "2.26.335": {
+      "status": "testing",
+      "note": "Beta release (Blip v0.308 / Blip 0.9): ships live Blip 0.9 neural vehicle-dynamics coaching (coaching_student_v3, run_id = 330, 79.19 zero-leakage 7-driver Bucket-0 V5 vs. 78.64 for Blip 0.8, 18 continuous dynamics metrics, Driver vs. Car causation, 8 pedal/steer edits, 12 physical levers, 0.00% Raidillon false brake-later calls, 79.2 ms local CPU inference, 1,080 6-voice  clips, all-4-sim fallback), a full Blip One-Voice fix eliminating the quieter/different-pitch second voice in the background (-16 dBFS clip leveling + 14 dB geometric stitcher, instant stock-6 rt21-v1 lock with zero gpt-4o-mini-tts or onyx fallback, immediate PTT/live interruption without blocking Spotter traffic or flags, recent automatic-line diagnostic memory, tighter 5 ms / 4.0 st pitch gating + 13 re-rendered outlier clips, and late-lap/final-lap fixes), Ambient Lighting night-eye brightness & per-flag controls (alert scaling within master brightness, Govee H6056 exit-brightness restoration, separate Idle brightness, Alert strength, per-flag toggles + Flag duration, calm steady pit limiter, clearer device-card labeling), Blip Drive <-> Blip 0.9 <-> Setup Lab closed-loop synergy, Level 1 + Level 2 zero-impact auto-updates, and the Blip 0.9 launch modal with a 7-day no-card Blip GO trial. Stable builds stay isolated on Blip 0.8 (run_id = 329). Checked with 12,309 coach-gate tests, 2,448 spotter tests, 172 core ambient tests, 42 core AI driver tests, real-weight 3-way parity, independent adversarial audits PASS, live Supabase migrations + Edge Functions + coaching_student_v3 run_id 330, blip-tests --beta-check READY, release asset guards, and EV-signed installer; physical-rig Blip 0.9 & One-Voice ear check, Govee H6056 check, Blip Drive loop, Setup Lab check, and installed upgrade checks pending."
+    },
+    "2.26.334": {
+      "status": "testing",
+      "note": "Beta release (Blip v0.307): overhauls Simagic Pedal Haptics (P-HPR / GT / Neo priority-tiered arbitration with pulse-trough ownership, 13 distinct tactile signatures including hydraulic ABS, wheel-hop Lockup, native/derived TC, two-stage Rev Match, load-scaled Gear Shift, sim-calibrated Suspension, and redline RPM warning, linear vs. ERM motor drive curves, authentic per-effect HID Play previews with universal E-Stop abort, one-click Feel Presets, per-pedal Motor selector, and Simagic/Fanatec Rescan) and Ambient Lighting (hardware brightness dimming + normalized dark-noise-safe chromaticity so whole-light Govee LAN H6056/H6047 kits dim cleanly down to 1% in shadows/tunnels/night without relay flapping, asymmetric fast-darken smoothing, 120 ms dark-end pacing, dual-band road/sky 3-minute SceneLevel shadows with 3 s sun lift & 18-24 s glare decay, 4K HDR 2x2 sub-grid tone-mapping, and upgraded automatic cockpit cropping that keeps smooth 4K asphalt while excluding virtual mirrors, charcoal pillars, hood shadow sweeps, night headlight cones, and twilight erosion). Includes everything in beta 2.26.333, beta 2.26.332, beta 2.26.331, and stable 2.26.330. Checked with 29 Core + 15 UI pedal haptics tests, 166 Core + 73 UI ambient tests, 2-round adversarial reviews PASS, blip-tests --beta-check READY, release asset & localized installer guards, and EV-signed installer; physical-rig pedal haptics, Govee 4K HDR ambient, motion/shaker, headset, and installed upgrade checks pending."
+    },
+    "2.26.333": {
+      "status": "testing",
+      "note": "Beta release (Blip v0.307): delivers the Motion physics, Crest Engine (weightless feel over crests), elevation/suspension/planar-haptics separation, gravity-leak & fault-reliability overhaul (plus rF2/LMU & BeamNG telemetry upgrades); full Bass-Shaker Haptics Mono physical output channel selector in Setup (Out 1-8, Both 1+2, + More outputs, disabled-jack probing, dynamic Core/WASAPI Exclusive multichannel width, stale split-mask clearing, unreachable-channel alerts, fixed Impact/Collision test in Refined/Optimized, consistent 1.5x Refined RPM Buzz voicing, DownshiftRevMatch scaling, Custom-zone lateral lean, 100ms post-kerb suspension recovery, accurate Refined 100% Signal Headroom, and ATS/ETS2 telemetry honesty); and live OTA Blip tuning version display & report attribution. Includes everything in beta 2.26.332, beta 2.26.331, and stable 2.26.330. Checked with 723 motion + 408 haptics Rust tests, 98 integration tests, 446 UI haptics + 65 UI motion tests, 3-round adversarial reviews PASS, blip-tests --beta-check READY, and EV-signed installer; physical rig motion/shaker feel and installed upgrade checks pending."
+    },
+    "2.26.332": {
+      "status": "testing",
+      "note": "Beta release (Blip v0.307): adds Corner-Physics Priority, Entry-vs-Exit Phase-Loss Attribution, 60 Hz Brake-Shape Coaching (retiring 'brake 5m later', catching double-pumping and timid ramp-in, and pivoting chicane/exit-priority/momentum corners onto real speed unlocks with 132 newly rendered 6-voice $0 stitched clips for Blip and Blip GO), plus OTA Remote Blip Tuning Policy (5-minute desktop sync + 60-second server prompt directives with version gating, strict bounds, and 1-query rollback so Blip tuning ships without an app update) and a quiet-lap guide fix. Includes everything in beta 2.26.331 and stable 2.26.330. Checked with 12,434 coach tests, 2,447 spotter tests, production replays, 14 whole-coach replays, 3-round adversarial reviews (0 High/Medium), blip-tests --beta-check READY, live Supabase migrations & Edge Functions, and EV-signed installer; live physical-rig Blip v0.307 ear check pending."
+    },
+    "2.26.331": {
+      "status": "testing",
+      "note": "Beta release (Blip v0.306): includes everything in stable 2.26.330 plus faster, cleaner installs and upgrades (targeted <100 ms legacy cleanup revision 2 without killing unrelated ffmpeg, <1 ms NSIS VC++ registry fast-path, HIDClass-scoped pedal filter bind, automatic startup pruning of stale ~150 MB updater temp folders, and thin-LTO + stripped trackpro-ui.exe for a smaller installer). Checked with 7/7 Tauri install_health tests, 10/10 HidHide + 23/23 legacy cleanup tests, 4/4 localized installer guards, blip-tests --beta-check READY, and EV-signed installer; installed upgrade check and live physical-rig Blip v0.306 ear check pending."
+    },
+    "2.26.330": {
+      "status": "recommended",
+      "note": "Current stable release (Blip v0.306): upgrades corner-by-corner Lap Guide coaching with intentional post-corner exit yield (holding briefly at exit and skipping the immediate next routine corner on tight/medium straights when Blip needs to explain the corner you just exited), immediate post-corner positive and negative reinforcement across both Automatic + Chatty and explicit Lap Guide mode, 3-stage progressive coaching depth (WHAT+WHY -> deeper EYES/FEEL/HOW -> 3-lap anti-nag cooldown -> final step-before check-in, resetting immediately on improvements or fault shifts), and brake-mark-nailed -> trail-brake longer/lighter layering backed by 462 newly rendered 6-voice $0 stitched clips (Blip and Blip GO). Includes everything from 2.26.329. Checked with 12,410 coach tests, 2,447 spotter tests, production replays, 14 whole-coach replays (0 worse, 5 better vs 2.26.329), independent adversarial review, blip-tests --beta-check READY, and EV-signed installer; live physical-rig ear check pending."
+    },
+    "2.26.329": {
+      "status": "recommended",
+      "note": "Previous stable release (2026-12-02), replaced by 2.26.330. Blip v0.305: promoted BLIP APEX 9.1M Pro neural coaching on PC (coaching_student_v2, run_id 329), zero-cost 6-voice deep car-balance coaching & Wave-2 60Hz physics drills, 1,209 eye-verified visual track anchors, redesigned Brake Approach HUD, always-current updater, fluid window sizing, native IL-2 Sturmovik motion & flight haptics, Blip GO ($9/mo) storefront visibility, one-click Reset to defaults in Blip Settings, hardened Stripe webhooks, and strictly employee-gated TrackPro OS isolation."
+    },
+    "2.26.328": {
+      "status": "testing",
+      "note": "Blip v0.304 beta: unblocks clean-corner car-balance coaching (exit oversteer, front-wash steering scrub, hot entry) at $0 across all 6 stock voices; renders and pre-warms 6-voice pre-recorded clips for Wave-2 closed-loop follow-ups, all 7 active physics drills, mastery celebrations, and BLIP APEX 9.1M Pro neural root-cause hints (366/366 CDN clips verified, 0% clipping); lifts Wave-2 60Hz technique cadence to 1/lap with single-1x resilience; wires BLIP APEX root causes into Focus secondary-angle promotion; closes background TTS render leaks and lap_guide_fade_notice refusals; adds safe 15-minute parked/sim-quit Realtime idle disconnect; and includes employee-gated TrackPro OS commissioning and Windows USB startup/port reliability hardening. Checked with 12,398 coach tests, 2,447 spotter tests, live brain-registry, blip-tests --beta-check READY against 2.26.326, and EV-signed installer build; live physical-rig ear check pending."
+    },
+    "2.26.327": {
+      "status": "testing",
+      "note": "IL-2 Sturmovik: Great Battles native motion & flight haptics beta (no SimHub required): auto-configures data\\startup.cfg for both 50 Hz UDP streams (coexisting with SimShaker/SRS/TelemFFB via addr1 chaining), drives full flight motion cues plus actuator & bass-shaker effects (warbird piston/jet RPM & firing-order rumble, native stall buffet, gunfire recoil, gear/flap clunks, touchdowns, dynamic concrete-vs-grass airfield roughness with headwind suppression, and combat hits, flak damage, bomb drops, and rocket launches), with Bank/Pitch safety self-checks and Console Mode support. Includes everything in 2.26.326 (Blip v0.303 / BLIP APEX 9.1M Pro), 2.26.325, and 2.26.324. Checked with 254 Rust Core tests, 85 targeted UI/i18n tests, and blip-tests --beta-check READY; live in-sim IL-2 flight check pending."
+    },
+    "2.26.326": {
+      "status": "testing",
+      "note": "Blip v0.303 beta: live BLIP APEX 9.1M Pro (coaching_student_v2, run_id 329) on PC with 10-class root-cause diagnosis, calibrated confidence, 1.83x faster 4x2 tiled CPU kernel (~1.32s/corner), resilient v1 fallback, and isolated v1/v2 canaries; Wave-2 Pro 60Hz physics drills, closed-loop cue follow-up, and AC/ACC Brain parity; 1,209 eye-verified track visual anchors across 30 road circuits; redesigned Brake Approach HUD (reference brake pressure + Blip reference sync + stale Last Corner fix); and multi-class DriverV3 core runtime. Checked with 12,388 coach tests, 2,446 spotter tests, blip-tests --beta-check READY against 2.26.325, and exact BLIP APEX parity; live rig ear/timing and installed upgrade checks pending."
+    },
+    "2.26.325": {
+      "status": "testing",
+      "note": "Blip v0.302 beta: simplified 4-card Blip Settings ('Ask only' mode) & deduplicated Blip Home, always-current channel updater (no chained updates) with 12h 'Remind me later' snooze, fluid 640x440 window sizing & Windows taskbar/DPI clamping with auto-compact sidebar and viewport-safe modals, 140 new verified track visual anchors, Setup Shop telemetry-guided donor scoring, and Blip Driver high-speed cornering updates. Supervised testing; multi-monitor DPI/taskbar, installed upgrade, and live rig checks pending."
+    },
+    "2.26.324": {
+      "status": "recommended",
+      "note": "Previous stable release (2026-11-27), replaced by 2.26.329. Blip v0.301: Blip GO ($9/mo unlimited automatic radio coaching), hard zero-leak proactive voice (routine coaching & 100,000+ rich post-corner wrap-ups stitched locally at $0 across all 6 stock voices; Realtime reserved for conversation), Wave 1-3 60Hz Technique Profile & Incident Autopsy, Spotter slow-down/course-cut time penalty fix (iRacing + AC1), complete Spotter/Blip zero-overlap split, natural 1.0x pitch & overlap fix, explicit mph/kph spoken speed units, countdown brake cones, Setup Shop v4 & Blip lap evidence, and 305 eye-checked track visual references across 11 circuits."
+    },
+    "2.26.323": {
+      "status": "testing",
+      "note": "Blip v0.300 beta: Wave 2 & Wave 3 Persistent Sim + Real Car Driver Technique Profile, 60Hz real-time technique recognition, 60Hz Incident & Mistake Root-Cause Autopsy Engine, skill-tier adaptive coaching (live Blip & Blip GO), longitudinal day/month/year progression & Coach/Brain UI card, 100% 6-voice stock clip parity, Setup Shop v4 GPU surrogates, and Blip Driving post-catch stability. Checked with 12,229 coach tests, 2,441 spotter tests, and 14 whole-coach replays (beta-check READY); live rig check pending."
+    },
+    "2.26.322": {
+      "status": "testing",
+      "note": "Blip v0.299 beta: Blip GO ($9/mo) listen-only radio tier, Wave 1 Advanced Technique Training 60Hz drills, WHY loss explanations, Stock-6 OpenAI voice standardization, Blip Driving RL v2 & steering/grip physics upgrades, and Setup Shop symmetric coupled solver & 107-car tech audit. Includes everything in 2.26.321 and 2.26.320. Supervised beta testing."
+    },
+    "2.26.321": {
+      "status": "testing",
+      "note": "Blip v0.298 beta: unified Lap Guide before-and-after HOW coaching with 60+ natural debrief variations, straight-line WHY+HOW technique teaching and 2-corner habit detection, humanized focus verdicts, 5 pre-corner fixes/lap in Chatty, and Blip Brain focus_pick Lap-2 fix. Includes everything in 2.26.320. Supervised testing; 12,215 coach tests, 2,628 spotter tests, and 14 recorded-session replays (130/130 bars, 109/109 scenarios) passed; live rig ear check pending."
+    },
+    "2.26.320": {
+      "status": "recommended",
+      "note": "Previous stable release (2026-11-25), replaced by 2.26.324. Setup Shop Driving Style upfront (Safe/Balanced/Pointy/My driving from Lap 1), fuel/ride-height compliance and high-speed gearing/aero fixes, Blip one-voice routing and braking/light-tap fixes, verifiable outcome loop, Chase Session Optimal with Fresh Reset, Haptics multi-amp/two-shaker full strength/presets/headroom meter, Spotter practice mode, and Billing locks."
+    },
+    "2.26.315": {
+      "status": "recommended",
+      "note": "Previous stable release (2026-11-22), replaced by 2.26.320. It had: Blip shared voice recordings, auto lap guide in practice, Fix this corner, force feedback for every driver, Your rig sign-up step, wet/tuned setups, League Night Season 2."
+    },
+    "2.26.300": {
+      "status": "recommended",
+      "note": "Previous stable release (2026-11-14), replaced by 2.26.315. It had: clearer Blip calls one corner at a time, a setup for every car at every track, laps up to 30 minutes, fewer freezes and false crash reports, motion USB drops reported at once, VR motion compensation, wheel light shows."
+    },
+    "2.26.266": {
+      "status": "recommended",
+      "note": "Previous stable release (2026-10-24), replaced by 2.26.300"
+    },
+    "2.26.253": {
+      "status": "testing",
+      "note": "AI Coach v0.274: choose Blip's reference lap from his overlay, his card shows only words you heard, lap call in his own voice, trackside references only in reach of the car, haptics Test at each effect's own strength. Includes 2.26.252. Supervised testing."
+    },
+    "2.26.252": {
+      "status": "testing",
+      "note": "AI Coach v0.273: choose the lap Blip coaches against, brake-board coaching, a fix after any corner that cost a tenth, track conditions on every lap, haptics RPM tables + up to 200% + a real shift thud, wheel side lights show every flag and faster traffic, Setup Shop one-click AI setup into iRacing. Includes 2.26.251. Supervised testing; haptics feel and side lights need hardware checks."
+    },
+    "2.26.251": {
+      "status": "testing",
+      "note": "AI Coach v0.272: LEDs & Dash open to every driver from the left menu, wheel LEDs and dash screens go dark while the PC sleeps or shuts down, SIMDID DV480 lights in a GT layout (4 lock-up + 8 rev + 4 lock-up), no brake red on a parked car in Ambient, new Support assistant checks for pedals, devices, mic, lap saving, sim telemetry and installs. Includes 2.26.250. Supervised testing; SIMDID changes need hardware checks."
+    },
+    "2.26.250": {
+      "status": "testing",
+      "note": "AI Coach v0.272: every dash flag drawn as the real flag (checkered board, meatball, blue stripe), standard serial LEDs (e.g. SIMDID DV480) driven the way those devices expect, monitor timing board keeps earlier sessions and shows the grid, Optimized seat impact and suspension refinements, Ambient guided Govee setup. Includes 2.26.249. Supervised testing; serial LEDs and flags need hardware checks."
+    },
+    "2.26.249": {
+      "status": "testing",
+      "note": "AI Coach v0.272: Optimized seat haptics are the default for new profiles (per-kit frequency ranges, full-stroke hits, a real thud on gear shifts; saved profiles unchanged unless the driver takes the new feel), Spotter calls no longer shake the seat, iRacing paved runoff no longer rumbles like grass, FFB Lab takes the wheel back in place after a brief loss. Includes 2.26.248. Supervised testing; shaker feel and FFB recovery need rig checks."
+    },
+    "2.26.248": {
+      "status": "testing",
+      "note": "AI Coach v0.272: Belt Tensioners and Wind Sim switched off while in testing; Blip coaches against verified trackside boards, kerbs and landmarks. Includes 2.26.247. Supervised testing; plan changes not yet run against a real charge; references cover verified corners only; live hardware, provider and upgrade checks pending."
+    },
+    "2.26.247": {
+      "status": "testing",
+      "note": "AI Coach v0.271: plan cards show talk time and chat allowances, in-app plan changes with the price shown first, signed-out trial label fix, Home checklist removed, Blip lap reads, Spotter traffic/recovery fixes, Endurance overlays, pedal upgrade recovery, belt tuning, Visual C++ runtime in the installer. Includes 2.26.245. Supervised testing; plan changes not yet run against a real charge; live hardware, provider and upgrade checks pending."
+    },
+    "2.26.245": {
+      "status": "testing",
+      "note": "AI Coach v0.270: measured-result coaching, slide explanations, safer voice routing, more Spotter reactions, Setup Shop history, Endurance sharing, visual streaming chat, track maps and wheel previews. Includes 2.26.244. Supervised testing only; live headset/shaker, simulator/provider and upgrade checks pending. Each setup needs exact-file garage/driving checks. Hosted activation is separate; creator conversion rewards remain inactive."
+    },
+    "2.26.244": {
+      "status": "testing",
+      "note": "AI Coach v0.269: Blip race information and references, lap-time Spotter reports, guided TrackPro Studio setup, Setup Shop receipts and completed-season Race Pass results. Includes 2.26.243. Supervised testing only; live headset, simulator/provider and upgrade checks pending. Fuji correction passes recorded-session checks; three-game live acceptance remains separate. Hosted Setup Shop/streaming activation is separate."
+    },
+    "2.26.243": {
+      "status": "testing",
+      "note": "AI Coach v0.268: Setup Shop, TrackPro Studio, Works Team, Endurance, Wheel Studio, Blip readiness/audio and Brake Approach. Includes 2.26.242. Supervised testing only; live hardware, provider and upgrade checks pending. Known Fuji replay issue remains open."
+    },
+    "2.26.242": {
+      "status": "testing",
+      "note": "AI Coach v0.267: direct Blip requests, game chat, visor routing and parked setup for missing control mappings; Spotter audio recovery. Includes 2.26.240 and unpublished 2.26.241. Live driving, hardware and installed-app checks pending."
+    },
+    "2.26.240": {
+      "status": "testing",
+      "note": "Recording audio, dash startup, session history, Settings navigation and FFB setup fixes. Includes 2.26.239; AI Coach v0.265 unchanged. Supervised testing only; physical hardware and installed-app checks pending."
+    },
+    "2.26.239": {
+      "status": "testing",
+      "note": "Combined beta with AI Coach v0.265: guided laps and references, per-output haptics, Govee, brake guidance, shared maps, dial controls and community chat. Supervised testing only; headset, driving and physical hardware checks pending."
+    },
+    "2.26.238": {
+      "status": "testing",
+      "note": "AI Coach v0.264: coaching data delivery status and more complete advice and practice-comparison records. Supervised testing only; live listening and driving-improvement acceptance pending."
+    },
+    "2.26.236": {
+      "status": "testing",
+      "note": "AI Coach v0.263: coaching playback and later corner evidence, plus practice comparison enrollment. Supervised testing only; live headset and driving-improvement acceptance pending."
+    },
+    "2.26.235": {
+      "status": "testing",
+      "note": "Buffered community voice, seat haptics and ambient lighting fixes. Supervised testing only; physical headset, shaker, Govee and installed-upgrade acceptance pending."
+    },
+    "2.26.216": {
+      "status": "recommended",
+      "note": "Previous stable release (2026-10-02), replaced by 2.26.266"
+    },
+    "2.26.196": {
+      "status": "testing",
+      "note": "Blip's word highlight follows Blip's voice (AI Coach v0.239): syllables counted in the audio, so it no longer falls behind on long answers; numbers and codes read as spoken; no highlight for non-English coaching. Everything in 2.26.195; supervised testing only; motion needs rig acceptance."
+    },
+    "2.26.195": {
+      "status": "testing",
+      "note": "Meet Blip (AI Coach v0.238): Blip overlay and page, actions that ask first, standing orders, weekly mission; phone pairing; Spotter page and language setting; Motion split into Motion and Motion setup with a response test and quieter actuators; VR overlays add-on; smaller, faster updates. Supervised testing only; motion needs rig acceptance."
+    },
+    "2.26.194": {
+      "status": "testing",
+      "note": "AI Coach demonstration candidate 6 (AI Coach v0.237): fastest-lap comparisons against every driver, anonymously, with an opt-out; beta download bar fix. Spotter voice creation waits on server setup. Includes 2.26.188 motion changes, still on validation hold; supervised testing only."
+    },
+    "2.26.193": {
+      "status": "testing",
+      "note": "AI Coach demonstration candidate 5: everything in 2.26.192, coach memory live, safer Spotter Market voice installs. Spotter voice creation waits on server setup. Includes 2.26.188 motion changes, still on validation hold; supervised testing only."
+    },
+    "2.26.192": {
+      "status": "testing",
+      "note": "AI Coach demonstration candidate 4: coach answer fixes, TrackPro AI setups, Spotter voice studio and lap-time clip fixes. Spotter voice creation waits on server setup. Includes 2.26.188 motion changes, still on validation hold; supervised testing only."
+    },
+    "2.26.190": {
+      "status": "testing",
+      "note": "AI Coach silence-after-action and spoken volume fixes. Includes 2.26.188 motion changes, still on validation hold; supervised testing only."
+    },
+    "2.26.189": {
+      "status": "testing",
+      "note": "AI Coach demonstration candidate. Includes 2.26.188 motion changes, still on validation hold; supervised testing only."
+    },
+    "2.26.188": {
+      "status": "testing",
+      "note": "Validation hold - supervised testing only. Persistence and Thanos protocol corrections; physical acceptance pending."
+    },
+    "2.26.187": {
+      "status": "buggy",
+      "note": "Validation hold - do not deliver. Settings recovery and controller protocol corrections pending a tested replacement."
+    },
+    "2.26.182": {
+      "status": "testing",
+      "note": "Coach answer completion, Starter model parity and AC lap feedback; recorded replay and digital audio checks passed"
+    },
+    "2.26.181": {
+      "status": "recommended",
+      "note": "Previous stable release (2026-09-11), replaced by 2.26.216"
+    },
+    "2.26.180": {
+      "status": "testing",
+      "note": "Compact Haptics mixer and warranty shipping fixes; installed-app and physical rig checks pending"
+    },
+    "2.26.179": {
+      "status": "testing",
+      "note": "OpenAI Coach delivery and gentler audio; headset and live driving validation pending"
+    },
+    "2.26.178": {
+      "status": "testing",
+      "note": "Omega motion profiles and Thanos recovery; physical rig validation pending"
+    },
+    "2.26.110": {
+      "status": "buggy",
+      "note": "Freeze reports on some machines; superseded"
+    }
   }
 }
