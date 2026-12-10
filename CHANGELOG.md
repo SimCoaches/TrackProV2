@@ -1,5 +1,13 @@
 # Changelog
 
+## TrackPro V2 2.26.342 - 2026-12-10 (beta)
+
+For supervised beta testing. Builds on beta 2.26.341 (**Blip v0.310**, full Assetto Corsa EVO & Assetto Corsa Rally support, swearing-free Clean/Salty Spotter tiers) and stable 2.26.338 with **97 new zero-swearing Salty Spotter lines (388 verified recordings)** across all 4 stock voices (Male/Echo, Female/Shimmer, Marin, and Cedar).
+
+- 97 New Clean-Salty Spotter Lines Across All 4 Stock Voices (388 Recordings): expands the swearing-free **Salty** Spotter tier from 23 to **120 lines** across Male (Echo), Female (Shimmer), Marin, and Cedar (`2,604` clips per pack, shipped as Opus in production), delivering sharp banter and dry sarcasm with **zero swearing** across all 16 personality moments (`focus`, `pace`, `attack_setup`, `attack_pressure`, `defense`, `overtake`, `mistake`, `track_limits`, `fuel`, `tires`, `pit`, `caution`, `restart`, `qualifying`, `race_start`, `final_lap`) and all 4 incident types (`car_contact`, `wall_contact`, `lost_control`, `off_track`).
+- Clean & Salty Swearing-Free, Unfiltered 18+ Only: keeps both Clean and Salty swearing-free with no 18+ gate while keeping all swearing plus cheeky innuendo in Unfiltered (18+).
+- Includes everything from beta 2.26.341 (full Assetto Corsa EVO & Assetto Corsa Rally hardware and UI support), beta 2.26.340 (Blip v0.310 Waves 0-5B, uncaged native Rust AVX2 Blip 0.9.2, driver log-audit fixes including the Braking approach tones toggle, hands-free Pace Notes, Spotter macros/ACC pits, live ACC/AC Setup A/B, and startup/WebView2/Telemetry/Works polish), and beta 2.26.339.
+
 ## TrackPro V2 2.26.341 - 2026-12-10 (beta)
 
 For supervised beta testing. Builds on beta 2.26.340 (**Blip v0.310**) and stable 2.26.338 with full **Assetto Corsa EVO** and **Assetto Corsa Rally** hardware & UI support (pedals, pedal haptics, under-seat shakers, motion, FFB Lab, belt tensioners, wind sim, wheel LEDs/dash, ambient lighting, onboard recording, and diagnostics) plus Spotter Clean/Salty swearing-free language filtering.
