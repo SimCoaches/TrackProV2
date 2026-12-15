@@ -1,5 +1,15 @@
 # Changelog
 
+## TrackPro V2 2.26.343 - 2026-12-15 (beta)
+
+For supervised beta testing. A small fix build on top of beta 2.26.342 (**Blip v0.310**, unchanged): the same code as 2.26.342 plus four fixes.
+
+- Assetto Corsa track maps no longer mirrored: outline, your dot, the field and corner marks now face like the game's own map.png.
+- Assetto Corsa Competizione track maps no longer mirrored (same cause). Maps learned on this PC before the fix are re-learned after one clean lap.
+- Track maps face the way drivers know them: no automatic turning; iRacing official maps drawn exactly as published in lap analysis (they were mirrored); learned iRacing outlines turned to match the official map for 141 tracks; the wheel dash keeps the real heading.
+- Uninstaller stops the running TrackPro UI and Core before removing files.
+- iRacing setup files keep the car's stock iRacing notes under the TrackPro notice.
+
 ## TrackPro V2 2.26.342 - 2026-12-10 (beta)
 
 For supervised beta testing. Builds on beta 2.26.341 (**Blip v0.310**, full Assetto Corsa EVO & Assetto Corsa Rally support, swearing-free Clean/Salty Spotter tiers) and stable 2.26.338 with **97 new zero-swearing Salty Spotter lines (388 verified recordings)** across all 4 stock voices (Male/Echo, Female/Shimmer, Marin, and Cedar).
