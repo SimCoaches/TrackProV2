@@ -1,5 +1,31 @@
 # Changelog
 
+## TrackPro V2 2.26.344 - 2026-12-15 (beta)
+
+For supervised beta testing. Builds on beta 2.26.343 and stable 2.26.338 with a Drift page, a Track Library with one-click installs, motion that stays on between sessions, new motion rigs, 3D replay and **Blip v0.311**.
+
+- Drift page for Assetto Corsa: reviews your runs (angle, speed, throttle, brake and steering against your own clean best), lets you place and share clipping zones, finds drivers on the server with a similar style, and adds a chase overlay for tandems. Turn it on under Features.
+- Track Library for Assetto Corsa: browse tracks, install one with a click straight into the game's tracks folder, start practice on it, roll back or remove it, and ask for or vote on new tracks. Installing needs a free TrackPro account. Tracks appear as they are published. Turn it on under Features.
+- Motion stays on: if you pressed Enable last, motion starts by itself once you are in the car, even after a PC restart. Disable or an E-stop keeps it off. It never starts in the middle of a drive after stopping by itself, and a controller fault still needs Enable. The controller's port is not opened when TrackPro starts. Press Enable once after updating. Force feedback already worked this way.
+- New motion rigs (beta): Vero Legend GT and Legend GTR, and the eRacing Lab RS Ultimate Gen 2. Do the first run slowly with nobody in the seat. Aircraft motion now follows each rig's own axes, with softer flap movement.
+- 3D replay: watch your laps on track-matched 3D layouts with the right class of car, camera views, two laps side by side and your onboard video. Each lap keeps its own recorded line and clock in the map and both 3D views. Track edges, heights and scenery are still approximate on many layouts.
+- Blip v0.311: picks up where you left off with practice plans, dated goals and your own speaking preferences, keeps its welcome short once the Lap Guide starts, gives braking lines more room on lighter brakers, and drops stale incident and lap-summary lines. Older duplicate engines are gone.
+- Monthly driving progress: see how your driving changed month by month, privately, on every plan.
+- Radar and track maps: cars show their number and class colour, +1 / -1 LAP and an early warning for cars closing from behind. Assetto Corsa and Competizione maps and radar face the right way, and the dash dot stays on the painted line.
+- Setup Shop: say how the car feels and get a change for it, then rate it so the next one is better.
+- Paint Studio: works alongside Trading Paints on iRacing and makes local Assetto Corsa and Competizione liveries.
+- Feature requests: send an idea from the title bar, follow it, and hear when it ships.
+- Fixes: the uninstaller closes TrackPro first, and iRacing setup files keep the car's own notes. Also new: chat no longer says a delivered message failed, and Simagic pedal haptics work when first switched on from a phone.
+
+Beta limits:
+
+- Motion starting by itself, the Vero Legend and the RS Ultimate have not been run on a real rig yet.
+- Tandem data has not been checked with two drivers on a live Assetto Corsa server.
+- A track install from the live library into the game has not been checked yet.
+- Blip now skips advice the lap data does not back up and keeps out of your braking zones, so it says a little less and its corner verdicts can come later. Tell us if it feels too quiet.
+
+Stable automatic updates stay on 2.26.338.
+
 ## TrackPro V2 2.26.343 - 2026-12-15 (beta)
 
 For supervised beta testing. A small fix build on top of beta 2.26.342 (**Blip v0.310**, unchanged): the same code as 2.26.342 plus four fixes.
