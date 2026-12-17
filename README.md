@@ -10,9 +10,11 @@ TrackPro updates are delivered through this public release channel. The app chec
 
 Latest stable release: TrackPro V2 2.26.338.
 
-Latest beta release: Beta [2.26.344](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.344) builds on beta 2.26.343 with a Drift page and Track Library for Assetto Corsa, motion that stays on between sessions, the Vero Legend and RS Ultimate motion rigs, 3D replay, monthly driving progress and **Blip v0.311**. The new motion features have not been run on a real rig yet.
+Latest beta release: Beta [2.26.345](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.345) builds on beta 2.26.344 with a reworked **Blip v0.312** (one decision-maker, coaching to your level, recordings for lines that were silent), an IL-2 motion fix and warranty shipping payments by email link. The new Blip and the flight motion have not been run on a real rig yet.
 
-Earlier beta builds included in 2.26.344 (their notes describe each build as tested):
+Earlier beta builds included in 2.26.345 (their notes describe each build as tested):
+
+Beta [2.26.344](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.344) builds on beta 2.26.343 with a Drift page and Track Library for Assetto Corsa, motion that stays on between sessions, the Vero Legend and RS Ultimate motion rigs, 3D replay, monthly driving progress and **Blip v0.311**. The new motion features have not been run on a real rig yet.
 
 Beta [2.26.343](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.343) is a small fix build on beta 2.26.342 (**Blip v0.310**, unchanged): Assetto Corsa and Assetto Corsa Competizione track maps are no longer mirrored, every track map faces the way drivers know it (iRacing official maps drawn as published, no automatic turning), the uninstaller stops TrackPro UI and Core before removing files, and iRacing setup files keep the car's stock notes under the TrackPro notice.
 
