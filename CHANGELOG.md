@@ -1,5 +1,26 @@
 # Changelog
 
+## TrackPro V2 2.26.345 - 2026-12-16 (beta)
+
+For supervised beta testing. Builds on beta 2.26.344 and stable 2.26.338 with a reworked **Blip v0.312**, an IL-2 motion fix and warranty shipping payments by email link.
+
+- Blip v0.312: one part of Blip now decides what to say and when, in place of several that held each other up. A corner's verdict comes sooner after you leave it.
+- Blip coaches to your level: your proven technique and pace set one level, and the advice changes with it.
+- Fewer silent moments: more than 2,300 lines in each voice that had no recording now have one, and every recording plays at the same loudness.
+- IL-2 Sturmovik motion: bank and pitch work again on installs where the rig went nearly flat. Motion in flight sims follows your rig's own axes, with softer flap movement (from 2.26.344).
+- Warranty: when shipping is due, the email has a payment link that opens on any phone without signing in to TrackPro. Pick a shipping option and pay there.
+- Race Pass: an unlocked reward is shown once per account, not again on every PC.
+- Setup Shop: it recognises a TrackPro setup you saved under your own name, asks for a few laps on it and on your own setup, and reminds you about one you saved but never loaded.
+- Discord: Coach settings explain how to set up Push To Mute, so your friends do not hear you talking to Blip.
+
+Beta limits:
+
+- The new Blip was checked on recorded laps and the IL-2 fix in a replay. Neither has run on a real rig yet.
+- DCS, Microsoft Flight Simulator and IL-2 motion still need a check on a real rig. Do the first flight with low strength.
+- Warranty payment links are new. If one does not work for you, contact support from the Support page.
+
+Stable automatic updates stay on 2.26.338.
+
 ## TrackPro V2 2.26.344 - 2026-12-15 (beta)
 
 For supervised beta testing. Builds on beta 2.26.343 and stable 2.26.338 with a Drift page, a Track Library with one-click installs, motion that stays on between sessions, new motion rigs, 3D replay and **Blip v0.311**.
