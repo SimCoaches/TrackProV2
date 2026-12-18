@@ -1,5 +1,30 @@
 # Changelog
 
+## TrackPro V2 2.26.346 - 2026-12-18 (beta)
+
+For supervised beta testing. Builds on beta 2.26.345 and stable 2.26.338 with **Blip v0.314**, a force feedback fix for drifting, wheel light games on every wheel and guided setup.
+
+- Blip v0.314: ask Blip for more setup changes ("what else", "full list") and it gives up to 8, ranked, each tied to where it showed up on your laps and what the car did there. On track it says the first three and keeps the rest for the pits. If your laps only support one or two, Blip says so and what it needs for more.
+- Blip tells you how your last try went: when it repeats a call at a corner, it adds what you did there last lap and whether that was closer than the lap before ("Last lap you braked 10 meters early, closer than the lap before"). When a call has stopped working, Blip says so and gives you different advice for that corner.
+- Blip setup steps are bigger (two to three clicks, inside the car's legal range), and after a garage change Blip tells you, change by change, whether it worked.
+- Setup Shop: Bigger fix now writes up to two changes for each problem you pick, up to four in one setup.
+- Force feedback: holding the wheel at full countersteer lock in a drift or a spin no longer cuts the force for a few seconds. The safety cut still works when the car is not sliding.
+- Wheel light games (LEDs & Dash, Light show): Lights Out, Whack-a-Light and Pit Sequence now work on every wheel: lit buttons, rev lights only, or on screen when the wheel is not plugged in or its lights are off. Each game has a leaderboard; signed-in drivers post their best.
+- Guided setup: Haptics, Force feedback and LEDs & Dash have a short step-by-step guide at the top that opens the first time a page is not set up, and comes back from the Guided setup button.
+- Haptics, Force feedback and LEDs & Dash have a Simple and an Advanced view. Advanced shows the pages as before; no saved setting changes.
+- Settings: one list of every wheel button and key TrackPro uses, with any button doing two jobs, and search now finds rig settings and opens the right page.
+- Assetto Corsa: Track Library > My library can install the Custom Shaders Patch for you, straight from the patch's own download page, with Undo. It is optional: nothing downloads until you confirm, and a patch you already have is left alone.
+- Haptics: the main Test plays about 3 seconds of driving (kerb, shifts, a bump, ABS braking) through your effects on every shaker, instead of a single tone.
+
+Beta limits:
+
+- Blip's longer setup answers were checked on recorded sessions and tests, but no recording has a driver asking for more changes, so nobody has heard the new answers yet.
+- Blip's last-lap sentence plays from recordings. On the stock voices you hear it once its recordings are made; until then Blip makes the call as before.
+- The force feedback fix and the wheel games have not been tried on a real wheel yet.
+- The Custom Shaders Patch install was checked against the real download (install, update and Undo) but not on a rig yet. TrackPro keeps a copy of every file it replaces, and Undo puts them back.
+
+Stable automatic updates stay on 2.26.338.
+
 ## TrackPro V2 2.26.345 - 2026-12-16 (beta)
 
 For supervised beta testing. Builds on beta 2.26.344 and stable 2.26.338 with a reworked **Blip v0.312**, an IL-2 motion fix and warranty shipping payments by email link.
