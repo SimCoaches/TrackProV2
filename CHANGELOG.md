@@ -1,5 +1,17 @@
 # Changelog
 
+## TrackPro V2 2.26.348 - 2026-12-18 (beta)
+
+For supervised beta testing. A small build on beta 2.26.347 and stable 2.26.338 (**Blip v0.314**, unchanged).
+
+- A new plan screen at the end of sign-up: Blip calling real corners at the top, one switch between Blip GO, Starter and Pro instead of four columns, and the free trial laid out step by step: everything unlocked today, a reminder email 2 to 3 days before it ends, then the first charge. It now says plainly that Blip's coaching is unlimited on every paid plan and that only two-way talk with Blip has a monthly allowance. Prices, the card requirement, one trial per account and the Free choice are unchanged.
+
+Beta limits:
+
+- The new plan screen was checked in tests and at the app's opening window size, not yet by a new driver signing up.
+
+Stable automatic updates stay on 2.26.338.
+
 ## TrackPro V2 2.26.347 - 2026-12-18 (beta)
 
 For supervised beta testing. A small fix build on beta 2.26.346 and stable 2.26.338 (**Blip v0.314**, unchanged).
