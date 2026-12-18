@@ -1,5 +1,17 @@
 # Changelog
 
+## TrackPro V2 2.26.347 - 2026-12-18 (beta)
+
+For supervised beta testing. A small fix build on beta 2.26.346 and stable 2.26.338 (**Blip v0.314**, unchanged).
+
+- IL-2 Sturmovik motion: TrackPro's safety check read IL-2's heading the wrong way round, so after a few minutes of ordinary turns it decided the bank was reversed and parked the rig ("Motion for IL-2 Sturmovik stopped: the aircraft data failed TrackPro's self-check"). It now reads it the right way. How the rig moves is unchanged, and a bank that really is reversed still stops motion.
+
+Beta limits:
+
+- The IL-2 fix was checked in tests that fly five minutes of turns each way, not yet in IL-2 on a rig. Do the first flight with low motion strength.
+
+Stable automatic updates stay on 2.26.338.
+
 ## TrackPro V2 2.26.346 - 2026-12-18 (beta)
 
 For supervised beta testing. Builds on beta 2.26.345 and stable 2.26.338 with **Blip v0.314**, a force feedback fix for drifting, wheel light games on every wheel and guided setup.
