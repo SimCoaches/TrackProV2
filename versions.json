@@ -2,6 +2,10 @@
   "_readme": "Curated per-version status shown in TrackPro's in-app Beta Channel version list (Settings). Statuses: 'recommended' | 'testing' | 'buggy'. Defaults when a version is absent here: stable releases show 'recommended', pre-releases show 'testing'. Add an entry to override — e.g. mark a beta 'buggy' the moment a field report confirms a real problem, with a short honest note. Synced to the public repo by scripts/publish-update-release.ps1 on every publish; the app fetches it raw from the public repo's main branch.",
   "updated": "2026-12-18",
   "versions": {
+    "2.26.347": {
+      "status": "testing",
+      "note": "Small fix build on 2.26.346 (Blip v0.314): IL-2 Sturmovik motion no longer stops after a few minutes of flying. Not flown on a rig yet: do the first flight with low motion strength."
+    },
     "2.26.346": {
       "status": "testing",
       "note": "Beta release (Blip v0.314): Blip says how your last lap at a corner compared, more setup changes when you ask, force feedback that stays on through a drift held at full lock, wheel light games on every wheel with leaderboards, guided setup and Simple/Advanced views on the rig pages. Not tried on a real wheel yet."
