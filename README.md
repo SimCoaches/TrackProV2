@@ -10,9 +10,11 @@ TrackPro updates are delivered through this public release channel. The app chec
 
 Latest stable release: TrackPro V2 2.26.338.
 
-Latest beta release: Beta [2.26.345](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.345) builds on beta 2.26.344 with a reworked **Blip v0.312** (one decision-maker, coaching to your level, recordings for lines that were silent), an IL-2 motion fix and warranty shipping payments by email link. The new Blip and the flight motion have not been run on a real rig yet.
+Latest beta release: Beta [2.26.346](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.346) builds on beta 2.26.345 with **Blip v0.314** (how your last lap at a corner compared, more setup changes when you ask, and whether each one worked), force feedback that stays on through a drift held at full lock, wheel light games on every wheel with leaderboards, and guided setup on the Haptics, Force feedback and LEDs & Dash pages. The force feedback fix and the wheel games have not been tried on a real wheel yet.
 
-Earlier beta builds included in 2.26.345 (their notes describe each build as tested):
+Earlier beta builds included in 2.26.346 (their notes describe each build as tested):
+
+Beta [2.26.345](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.345) builds on beta 2.26.344 with a reworked **Blip v0.312** (one decision-maker, coaching to your level, recordings for lines that were silent), an IL-2 motion fix and warranty shipping payments by email link. The new Blip and the flight motion have not been run on a real rig yet.
 
 Beta [2.26.344](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.344) builds on beta 2.26.343 with a Drift page and Track Library for Assetto Corsa, motion that stays on between sessions, the Vero Legend and RS Ultimate motion rigs, 3D replay, monthly driving progress and **Blip v0.311**. The new motion features have not been run on a real rig yet.
 
