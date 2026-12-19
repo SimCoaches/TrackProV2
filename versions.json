@@ -2,6 +2,10 @@
   "_readme": "Curated per-version status shown in TrackPro's in-app Beta Channel version list (Settings). Statuses: 'recommended' | 'testing' | 'buggy'. Defaults when a version is absent here: stable releases show 'recommended', pre-releases show 'testing'. Add an entry to override — e.g. mark a beta 'buggy' the moment a field report confirms a real problem, with a short honest note. Synced to the public repo by scripts/publish-update-release.ps1 on every publish; the app fetches it raw from the public repo's main branch.",
   "updated": "2026-12-18",
   "versions": {
+    "2.26.349": {
+      "status": "testing",
+      "note": "Small build on 2.26.348 (Blip v0.314): a slim Gear & Speed overlay, a Minimal look for the Pedals overlay, and a Creator tab for verified track creators. The new overlay has not been used in a race yet."
+    },
     "2.26.348": {
       "status": "testing",
       "note": "Small build on 2.26.347 (Blip v0.314): a new plan screen at the end of sign-up with the free trial laid out step by step, and Blip's coaching shown as unlimited on every paid plan. Not tried by a new driver signing up yet."
