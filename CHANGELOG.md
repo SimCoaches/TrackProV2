@@ -1,5 +1,19 @@
 # Changelog
 
+## TrackPro V2 2.26.349 - 2026-12-18 (beta)
+
+For supervised beta testing. A small build on beta 2.26.348 and stable 2.26.338 (**Blip v0.314**, unchanged).
+
+- A new Gear & Speed overlay: a slim pill with your gear, speed, RPM and shift dots. It floods red at your car's shift point and turns blue on the pit limiter. Turn it on on the Overlays page.
+- A Minimal look for the Pedals overlay, in its settings.
+- Verified track creators get a Creator tab in the Track Library, where they make their own upload key for their AI agent.
+
+Beta limits:
+
+- The new overlay and the Pedals look were checked in tests and previews, not yet in a race. The Creator tab has not been tried in an installed app yet.
+
+Stable automatic updates stay on 2.26.338.
+
 ## TrackPro V2 2.26.348 - 2026-12-18 (beta)
 
 For supervised beta testing. A small build on beta 2.26.347 and stable 2.26.338 (**Blip v0.314**, unchanged).
