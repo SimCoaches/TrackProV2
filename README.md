@@ -10,9 +10,11 @@ TrackPro updates are delivered through this public release channel. The app chec
 
 Latest stable release: TrackPro V2 2.26.338.
 
-Latest beta release: Beta [2.26.348](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.348) is a small build on beta 2.26.347 (**Blip v0.314**, unchanged): a new plan screen at the end of sign-up with the free trial laid out step by step and Blip's unlimited coaching said plainly. It has not been tried by a new driver signing up yet.
+Latest beta release: Beta [2.26.349](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.349) is a small build on beta 2.26.348 (**Blip v0.314**, unchanged): a slim Gear & Speed overlay, a Minimal look for the Pedals overlay, and a Creator tab for verified track creators. The new overlay has not been used in a race yet.
 
-Earlier beta builds included in 2.26.348 (their notes describe each build as tested):
+Earlier beta builds included in 2.26.349 (their notes describe each build as tested):
+
+Beta [2.26.348](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.348) is a small build on beta 2.26.347 (**Blip v0.314**, unchanged): a new plan screen at the end of sign-up with the free trial laid out step by step and Blip's unlimited coaching said plainly. It has not been tried by a new driver signing up yet.
 
 Beta [2.26.347](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.347) is a small fix build on beta 2.26.346 (**Blip v0.314**, unchanged): IL-2 Sturmovik motion no longer stops after a few minutes of flying. The IL-2 fix has not been flown on a rig yet.
 
