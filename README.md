@@ -10,9 +10,11 @@ TrackPro updates are delivered through this public release channel. The app chec
 
 Latest stable release: TrackPro V2 2.26.338.
 
-Latest beta release: Beta [2.26.349](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.349) is a small build on beta 2.26.348 (**Blip v0.314**, unchanged): a slim Gear & Speed overlay, a Minimal look for the Pedals overlay, and a Creator tab for verified track creators. The new overlay has not been used in a race yet.
+Latest beta release: Beta [2.26.350](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.350) is a larger build on beta 2.26.348 (**Blip v0.315**) that includes 2.26.349, which was taken offline: Communities you can start and run yourself, with chat, voice, events and league standings; a session review after each run, speed sliders for Blip and the Spotter, a clearer Spotter that no longer cuts Blip off, coaching that says what you did last lap first, and fixes for setup, sign-in and memory. Communities have not been used by a real league yet, and the coaching and Spotter changes have not been used in a live race.
 
-Earlier beta builds included in 2.26.349 (their notes describe each build as tested):
+Earlier beta builds included in 2.26.350 (their notes describe each build as tested):
+
+Beta 2.26.349 (taken offline) is a small build on beta 2.26.348 (**Blip v0.314**, unchanged): a slim Gear & Speed overlay, a Minimal look for the Pedals overlay, and a Creator tab for verified track creators. The new overlay has not been used in a race yet.
 
 Beta [2.26.348](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.348) is a small build on beta 2.26.347 (**Blip v0.314**, unchanged): a new plan screen at the end of sign-up with the free trial laid out step by step and Blip's unlimited coaching said plainly. It has not been tried by a new driver signing up yet.
 
