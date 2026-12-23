@@ -1,5 +1,54 @@
 # Changelog
 
+## TrackPro V2 2.26.350 - 2026-12-19 (beta)
+
+For supervised beta testing. A larger build on beta 2.26.348 and stable 2.26.338 (**Blip v0.315**). It includes everything from beta 2.26.349, which was taken offline.
+
+- Communities: start your own league, drift group, sim center or group of friends inside TrackPro, and run it yourself. Each one has its own text chat, voice and screen sharing, roles, private channels, events and invite links.
+- Leagues in a community get seasons, points, dropped rounds, penalties and standings. After an iRacing race, pick it from your list and the whole finishing order fills in, including drivers who don't use TrackPro.
+- Community invite links open as a web page anyone can read, and events and results can also be posted to a Discord channel.
+- Blip and the Spotter each have a speed slider, 0.75x to 1.5x, in their settings and in the title-bar radio menu. Normal speed is unchanged. You can also tell Blip to talk faster or slower.
+- Blip tells you what you did last lap before he says what to change. He repeats himself less, and tries another way when a fix is not working. He also says why you lost time: a slowdown, a spin, or a front that pushes every lap.
+- In short, busy sections Blip now says the fix for the corner that is costing you time, instead of running out of room. He says how much a corner cost before he asks what happened, and no longer asks about a lap that was fine.
+- A new session review opens after you leave the car: each corner against your reference lap or your own best, with one thing to try. It is also on the Report Card and in Telemetry.
+- The session review shows which wheels locked and where, corners where the front pushes, and how the conditions differed. Lock-ups in iRacing are read from the recording iRacing writes, so they need that recording.
+- Picking another reference lap, on Blip's page or in his overlay, starts him fresh against that lap. The review, the reference picker and Blip can tell you how that lap's setup differs from yours, as directions and never as numbers.
+- The Spotter no longer cuts Blip off while he is answering you. Urgent calls still play at once, over a quieter Blip.
+- The Spotter has a clearer voice. Warnings that stopped after the first sentence are complete again, and Marin's "Car inside" is in her own voice.
+- Race control you ask Blip for (pace laps, clearing a black flag, wave-bys, pits, restarts) now runs without a second "confirm". Penalties, kicks and session changes are still never guessed.
+- Laguna Seca: the Corkscrew is Turn 8 from its braking point, and its right-hander is Turn 8a.
+- A "Brake beeps" switch on Blip's own screen.
+- My Features is open to Starter members and up: say what you want TrackPro to do, and it gets built for you.
+- A new Gear & Speed overlay: a slim pill with your gear, speed, RPM and shift dots. Turn it on on the Overlays page.
+- A Minimal look for the Pedals overlay, in its settings.
+- Each overlay can be shown or hidden separately in the car, in the garage and in replays. Standings and Relative show a caution banner, which you can turn off.
+- Setup Shop can compare two saved iRacing setups, or your garage setup against the one it made, side by side.
+- Stream Deck: launch keys for Assetto Corsa Rally and IL-2.
+- The Track Library now clearly identifies the original Assetto Corsa on PC. Verified creators can choose several track ZIPs, copy instructions for their AI agent and retry a first upload that stopped before a draft was saved.
+
+Fixes:
+
+- Setup: "TrackPro Core could not be closed" when a USB controller had stopped responding, and an old Core left running after an update.
+- Sign-in: the "PKCE code verifier not found" error when logging in with a sim running.
+- Memory: telemetry no longer builds up in TrackPro's windows, and each overlay gets only the data it uses.
+- Talk buttons and pedals no longer wait on a USB device that never answers.
+- Motion: in flight sims, holding a turn no longer lets the seat sink as far while you are still pulling.
+- Motion: steep banking keeps its lean instead of losing part of it to the car's small pitch.
+- Thanos: when the controller's port will not open, the message includes the reason Windows gave.
+
+Beta limits:
+
+- Blip's and the Spotter's changes were checked in tests and on recorded laps, not yet in a live race. The banking and flight changes have not been felt on a rig, and the Thanos message has not been seen on one.
+- The session review was checked in tests and on recorded laps, not on a rig. Reading iRacing's recording while iRacing is still writing it has not been tried in a live session.
+- Blip repeats himself less, so some laps have fewer coaching lines than in 2.26.348.
+- Communities were tested on the live server with test accounts, including voice and screen sharing between two browsers. They have not been used by a real community, in the installed app on two PCs, or with a real Discord channel. They are on the PC only for now, and only iRacing results fill in by themselves.
+- The new overlay and the Pedals look have not been used in a race yet, and the Creator tab has not been tried in an installed app.
+- My Features has not been tried from a member's account or on a rig yet. Each feature is tested on a made-up race before you get it. On a very busy day a request may have to wait until the next day.
+- The setup fixes were tested with stand-in programs, not on a PC with a stuck USB controller.
+- The overlays were measured as they ship, but the whole installed app's memory has not been measured yet.
+
+Stable automatic updates stay on 2.26.338.
+
 ## TrackPro V2 2.26.349 - 2026-12-18 (beta)
 
 For supervised beta testing. A small build on beta 2.26.348 and stable 2.26.338 (**Blip v0.314**, unchanged).
