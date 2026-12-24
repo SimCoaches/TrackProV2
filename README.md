@@ -8,11 +8,11 @@ Download the latest signed installer from the [TrackPro V2 releases page](https:
 
 TrackPro updates are delivered through this public release channel. The app checks the latest release, shows the changelog, downloads the signed installer, applies the update, and restarts.
 
-Latest stable release: TrackPro V2 2.26.338.
+Latest stable release: TrackPro V2 2.26.352.
 
-Latest beta release: Beta [2.26.352](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.352) is a larger build on beta 2.26.350 (**Blip v0.316**): Blip says what to change to carry more speed and remembers you better, race overlays in OBS, new overlays with guidance on the road for iRacing, TrackPro for pedals from other makers and for pedals on a wheel base, Remote Support for every account, a free Setup Shop, and Assetto Corsa without Content Manager, with hosting and invites. It was checked in tests and on recorded laps, not on a rig or in a live race yet, and pedals from other makers were not tried on the real pedals yet.
+Stable [2.26.352](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.352) brings everything from the betas since 2.26.338 (**Blip v0.316**): **Setup Shop is free for every account**, Blip says what to change to carry more speed and remembers you better, a session review after each run, race overlays in OBS, new overlays with guidance on the road for iRacing, Communities you can start and run yourself, Remote Support for every account, TrackPro for pedals from other makers and for pedals on a wheel base, Assetto Corsa without Content Manager with hosting and invites, and support for Assetto Corsa EVO and Assetto Corsa Rally. It installs a new pedal driver, signed by Microsoft: if TrackPro runs your pedals, restart Windows once after updating and check every pedal before you race. Some of it was checked in tests and on recorded laps, not on a rig or in a live race yet, and pedals from other makers were not tried on the real pedals yet.
 
-Earlier beta builds included in 2.26.352 (their notes describe each build as tested):
+Earlier beta builds, all included in 2.26.352 (their notes describe each build as it was tested):
 
 Beta [2.26.350](https://github.com/SimCoaches/TrackProV2/releases/tag/v2.26.350) is a larger build on beta 2.26.348 (**Blip v0.315**) that includes 2.26.349, which was taken offline: Communities you can start and run yourself, with chat, voice, events and league standings; a session review after each run, speed sliders for Blip and the Spotter, a clearer Spotter that no longer cuts Blip off, coaching that says what you did last lap first, and fixes for setup, sign-in and memory. Communities have not been used by a real league yet, and the coaching and Spotter changes have not been used in a live race.
 
