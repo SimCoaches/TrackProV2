@@ -1,5 +1,100 @@
 # Changelog
 
+## TrackPro V2 2.26.352 - 2026-12-23 (beta)
+
+For supervised beta testing. A larger build on beta 2.26.350 and stable 2.26.338 (**Blip v0.316**). It brings a new pedal driver, signed by Microsoft: if setup asks you to restart Windows, do it before you race.
+
+- You no longer need to know the turn numbers. Blip says where the corner is: "Next corner, Turn 3, brake earlier". When another corner comes first, he says "After this one" or "After the next corner". You can turn it off under "Say which corner is next".
+- When Blip corrects you after a corner, he now says it again the next time you get there, while you can still do something about it.
+- He can name every corner shortly before you reach it. Ask him, or turn on "Name every corner". It stays on for practice until you stop it, also after a restart.
+- Ask "which one is Turn 8?" and he tells you where it is, then says so as you get there.
+- When you slow a corner too much, Blip now says what to change to carry more speed: less brake, shorter on the brake, off the brake sooner, no coast, turn in earlier, lift less or stay on the throttle longer. He picks it from what your own pass measured.
+- He says the same reason before the corner, after it, in the lap guide and when you ask him.
+- If the speed was already gone before the corner, he says so instead of asking for more entry speed.
+- After a practice lap, Blip now tells you which corner cost you time and what to change there, instead of only how far you were off your best.
+- If that corner comes too soon after the line, he explains the next one he still has time for.
+- The lap guide's first sentence is no longer cut off at the end.
+- The lap note no longer says only "carry more speed": it names what to change at that corner.
+- Blip now feels when the front tires wash wide compared with your other laps at that corner. He tells you why when he measured it, like too much speed or too much steering, and what to do about it.
+- The next time you reach that corner, he asks for what the car needs, like slower in or less steering, instead of going quiet or asking for more speed.
+- Blip now tells you when the rear stepped out, on the way into a corner or on the way out, and what to do about it. If you braked harder than usual there, he says so. He only speaks up about a clear slide. In practice he stays quiet about some of them, so we can measure whether the call helps.
+- When there is no time for a full sentence in the lap guide, Blip says the short fix, like "Less brake" or "No coast", instead of only the gear.
+- Blip no longer says the same sentence twice in a row, like "Don't chase entry here. Don't chase entry here."
+- If his introduction can't play, Blip waits before he tries again instead of trying nonstop.
+- Blip knows you better. He remembers why you race, who you race with, your rig and what is coming up, next to what makes you faster. When something changes he uses the new answer, and he asks how your race went.
+- Ask Blip about something you told him long ago and he finds that conversation.
+- Coaching history has an "About you" part, with a button to tell Blip about yourself.
+- Blip no longer loses what you told him. When you let go of the radio button right after your last word, he used to answer without his notes about you and forgot what you had just said. He also refused voice settings you asked for that way. All fixed.
+- Talk over Blip while he starts an answer and he hears you. What you said then used to be lost.
+- Take your time on the radio: a long story with a pause in it is remembered whole.
+- He notices what you do too, like running the race for your league or who you race with every week.
+- Session reviews no longer go missing. About half were lost before they reached you. They also arrive faster and read like a coach talking: short sentences, plain words.
+- Radar in iRacing: the cars around you are now placed side to side too, instead of in a guessed lane. iRacing does not give that distance, so TrackPro works it out from how each car moves along the lap.
+- New overlays: Delta Bar, Battle, Weather and Lap Log.
+- Track Map shows every car on track, or only you, with your own dot colors and car numbers.
+- Standings and Relative: pick the columns and their order. 14 overlays can use your own accent color, and you can share a layout with a friend.
+- New guidance overlay for iRacing: arrows on the road along the reference line, colored by its pedals, with BRAKE, LIFT and APEX signs.
+- New cue strip for every sim with a reference lap: it counts down to the next brake point, lift and apex, and shows your speed and pedals. In Assetto Corsa, ACC, Le Mans Ultimate and rFactor 2 it also shows how far you are off the line.
+- Both follow the fastest lap for your car and track, or a lap you pick.
+- Live delta, Ghost Lap, Last Corner, Corner View, Reference Trace and Brake Approach no longer go blank or jump as you cross the start/finish line.
+- Pedals from other makers: TrackPro now knows most USB pedal sets from Fanatec, Simagic, MOZA, Heusinkveld, Asetek, Thrustmaster (T-LCM), Logitech (PRO, RS), VRS, SIMSONN and others. On the Pedals page, "Use TrackPro" gives them curves, deadzones, calibration and profiles, and hides the pedals themselves from games so nothing is doubled.
+- If TrackPro doesn't know how your pedal set is wired, it asks you once which axis is which pedal. Until you have chosen, your games keep reading the pedals directly.
+- TrackPro never takes over your pedals by itself. Your pedal maker's own software stays in charge until you press "Use TrackPro", and "Keep my pedal software" hands them back. The Fanatec V3 no longer starts by itself either. If yours already ran through TrackPro, it keeps running, so your games stay set up.
+- Pedals plugged into your wheel base work with TrackPro too, on bases from Fanatec, MOZA, Logitech, Thrustmaster and others. Press "Use TrackPro" on the Pedals page and you get curves, deadzones, calibration and profiles. Your games keep the pedals you already assigned, and steering and force feedback are not touched. "Keep my pedal software" puts it back.
+- The first time, Windows asks for your permission and the wheel base restarts itself. Close your games and take your hands off the wheel for that.
+- Wrong pedal? Change axis: a new button at the top of the Pedals page shows every axis live. Press a pedal, see which bar moves, and click which pedal it is. Two pedals the wrong way round swap at once and keep their calibration. A pedal on a new axis needs one calibration, and "Back to automatic" undoes it. It works for Sim Coaches pedals and for the pedal sets TrackPro runs.
+- Pedal vibration on more sets, each kind of motor with its own tuning: MOZA mBooster and Pedal Haptic Module, SIMSONN Plus X, and Simagic P-HPR motors on the P500, P700 and P1000 as well as the P2000. Simucube ActivePedals get TrackPro's effects as force. All off until you turn them on.
+- The P1 Pro handbrake is hidden from games while TrackPro runs, so it shows up once and not twice.
+- Every Race Pass look for overlays is redrawn, smoke and fire included. Overlays no longer have hard cut edges, and they no longer flash on and off.
+- Your race overlays now work in OBS: all of them in one source, placed as on your screen, or one source per overlay. Switch it on under Overlays, OBS. With OBS connected, TrackPro adds them to your scene for you, or you copy a link.
+- Watching another car in a replay never counts as your own laps. Showing overlays in replays works in iRacing, AC EVO and F1.
+- Setup Shop is free for every TrackPro account, with or without a plan.
+- See a paid feature running before you pay for it: press See it live on a locked feature to try it on sample data, or copy a link that shows it to a friend.
+- My Features asks before it builds. When your words don't say where something should show up, it asks up to three short questions first. It shows how much of this month's building you have left, says up front when a feature needs more than that, and your monthly limit no longer stops a build that has started.
+- Share your screen in TrackPro's own voice channels, and press Watch to see someone else's. Free accounts share in 720p, Blip GO and up also in 1080p.
+- Communities: moderators can stop a screen share or turn sharing off for someone. Admins pick the channel where messages from TrackPro arrive, marked Official.
+- Mute Discord while you talk to Blip: TrackPro now sets up the mute key with you, step by step, and tests it. A link under Blip's Push-to-Talk button takes you there.
+- Remote Support (PitStop) is now in the left menu for everyone with an account. Members can help each other with a code, with no other program needed: open Get help to make a code, or Help someone to type one in.
+- The remote picture fits your window, and the toolbar has a button for each screen and one for all of them together.
+- Name your PCs, see each one's Remote ID, and open your own PCs from My PCs.
+- One remote session lasts 5 minutes on a free account and 1 hour on a paid plan. You can connect again right away, as often as you need. Both people can press End session, and the remote window closes.
+- Assetto Corsa without Content Manager: the Track Library is now called Assetto Corsa. Pick your track, car and livery by their pictures, with search, brands, favorites and the ones you drove last.
+- Drive in Assetto Corsa: practice, race, race weekend, hotlap or drift. Choose who you race, how fast they are, where you start, the time of day and the sky.
+- Driving help in Assetto Corsa: Easy, Some help or Like the real car in one click, or set gears, clutch, ABS, traction and stability control, damage, tire wear and fuel yourself. TrackPro saves it in the game's own settings.
+- Race online in Assetto Corsa: see who is on each server, how far away it is and which cars are free, then join from TrackPro. If a server turns you away, TrackPro tells you why.
+- Host your own Assetto Corsa session, run by your own PC, for free: pick the track, the cars and a free drive, race or race weekend, and press Start and drive. TrackPro sets up the server, Windows Firewall and your router.
+- Send your friends one invite and they join with a click, password included. They need this beta too. TrackPro tells you whether people outside your home can reach you, and what to do if they can't.
+- While it runs you see who is on and their laps, and you can start the next session, send a message or remove a driver. Keep it for friends or put it on the game's public list.
+- Add cars, tracks and liveries to Assetto Corsa by dropping the download on TrackPro. You see what is in it first, and you can take it out again at any time. Programs inside a download are never run or added.
+- Settings for Assetto Corsa: pick Smooth, Balanced or Best looking in one click, or set every picture and sound setting yourself. Your own mix is kept, so you can go back to it.
+- Measure the frame rate: TrackPro plays the game's own test lap and shows what each look gives on your PC. This test has not been tried in the real game yet.
+- Fit the view to your screen: enter its size and how far away you sit, and TrackPro sets the field of view or your three screens.
+- All settings of Custom Shaders Patch, with search. The ones most drivers want come first, and you can see what you changed and put it back.
+- Custom Shaders Patch can keep itself up to date. That is on when TrackPro installed the patch, never runs while a sim is open, and has a switch on its card.
+- Results in Assetto Corsa: your last sessions with every lap, sector and cut, the finishing order, drift points and your best lap for each track and car. "Drive again" sets the same track, car and livery.
+- Replays in Assetto Corsa: see which race each one is, watch it, and keep the ones you want before the game throws them away.
+- Assetto Corsa servers that need booking: book a place, change your car or give the place back, and see how long until the race opens.
+- Join buttons on websites and in Discord can open in TrackPro instead of Content Manager. Turn it on in Race online.
+- Event Mode: one button sets up Assetto Corsa so the car goes back to its pit box between drivers. It needs Custom Shaders Patch, and no longer needs Content Manager.
+- Opening a replay, joining after a booking and the pit box button have not been tried in the real game yet.
+- To see it, turn on Assetto Corsa under Additional Features.
+
+Beta limits:
+
+- Checked in tests and on recorded laps, not on a rig yet.
+- USB pedal sets from other makers were not tried on the real pedals yet. After "Use TrackPro", assign those again in each game, and check all of them before you race. "Keep my pedal software" puts everything back.
+- Pedals on a wheel base are still being tested. We tried our driver on one Fanatec CSL with Windows 11. The switch in TrackPro, other bases and Windows 10 have not been tried yet. Check your pedals in the game before you race, and tell us with the bug button if something is wrong.
+- Pedal vibration on those sets starts from calculated settings. Start low. It does not reach pedals plugged into a wheel base.
+- Effects on active pedals and pedal motors are still being tested. If you run into a bug or the feedback feels wrong, turn them off and tell us with the bug button at the top of TrackPro.
+- Remote Support has not been tried yet on a sim with three or four screens.
+- Remote Support's time limit, End session and updating from an older version have not been tried between two real PCs yet.
+- Overlays in OBS were tried in a real OBS with made-up race data, not on a live stream yet. They need OBS 31 or newer, on the same PC as TrackPro. Overlays you built yourself in My Features stay on your own screen.
+- Assetto Corsa: a night race against four cars, a foggy drift session, driving help and joining a password-protected server were started in the real game and came up right. Nobody has driven a full race this way yet.
+- Hosting in Assetto Corsa was tried on one PC. Nobody has joined from another home yet.
+- Custom Shaders Patch updating itself was tested on test folders, not with a new version of the patch yet.
+- The guidance overlays were checked on recorded laps with one screen, not in a race or on three screens yet: the arrows in iRacing, the strip also in Assetto Corsa, ACC and Le Mans Ultimate.
+- The Radar's side distances in iRacing were compared with 48 recorded races, not tried in a live race yet. They are an estimate: best on road courses, weaker on ovals and at very low speed.
+
 ## TrackPro V2 2.26.350 - 2026-12-19 (beta)
 
 For supervised beta testing. A larger build on beta 2.26.348 and stable 2.26.338 (**Blip v0.315**). It includes everything from beta 2.26.349, which was taken offline.
@@ -235,7 +330,7 @@ Stable release promoting everything from betas 2.26.331 through 2.26.335 (Blip 0
 - Guaranteed Blip Bug Reporting, AI Triage & Team Alerts: Blip now always accepts and submits driver bug reports with zero submission errors (backing up offline or transient failures in a durable local outbox that auto-flushes with automatic retry); new server-side `bug-report-triage` pipeline classifies severity, product area, likely cause, fingerprint, and recommended action, and delivers multi-channel team alerts via live Realtime admin toasts, notification bell inbox, Operations/Driver Reports unread badges, email, and webhook.
 - Disappearing Overlay Fix & Customizable Overlays + Hybrid iRacing Radar: adds native Windows Z-order/visibility inspection (`overlay_inspect_window`, `overlay_ensure_visible`, `overlay_keep_on_top`) bypassing Tao's cached no-op with async `ShowWindowAsync` / `SWP_ASYNCWINDOWPOS`, DWM-cloak/off-screen/foreground-sim detection, WebView2 controller repaint nudging, deterministic locked-mode watchdog recovery, and clean `set_overlay` reset support for every overlay including Haptics; adds customizable columns & headers on Relative/Standings/Fuel overlays (car make/class, black/meatball/towed flags, laps since pit, row counts, SOF, track wetness/conditions, estimated race fuel) and a hybrid iRacing Radar overlay.
 - Blip v0.309 Rain/Weather/Tires, Driver Honesty, Pronunciation & Drill Controls: wires full iRacing track wetness, weather forecast, and tire compound telemetry into Blip with balanced acceptance of driver-stated facts; adds driver name/nickname pronunciation support and personal-best / purple-lap celebrations; adds `BlipEngineDirector`, stoppable Advanced Technique / Driver Lab drills (and automatic disarm when switching drills), hardened `rt21-v2` voices, continuous corner callouts from lap 0 out-lap, Fuji GP Turn 6 curvature-snapped braking windows, Sebring Turn 5 flat-out exit room (without overriding real wet/braking passes), mid-race WebRTC/AudioContext stall recovery, and deterministic Stop Blip teardown.
-- Haptics, Ambient Lighting & Dash Upgrades: adds Brake Deceleration bass-shaker effect (Gabe's SimHub-inspired heavy-braking pit-of-stomach cue) with clearer Haptics Priority UI; adds Simagic Brake Gear Shift pedal haptics and 24 Hz+ presets; adds Ambient Lighting telemetry effects, 10-200% boost, sharper shadow cuts, and clean PC shutdown/sleep Govee blackout; and adds 56 country flags to the dash idle screen.
+- Haptics, Ambient Lighting & Dash Upgrades: adds Brake Deceleration bass-shaker effect (a heavy-braking cue you feel in the pit of your stomach) with clearer Haptics Priority UI; adds Simagic Brake Gear Shift pedal haptics and 24 Hz+ presets; adds Ambient Lighting telemetry effects, 10-200% boost, sharper shadow cuts, and clean PC shutdown/sleep Govee blackout; and adds 56 country flags to the dash idle screen.
 - Field Reliability Fixes (FFB, LMU, Setup Shop, Racecraft & Spotter): fixes mid-race DirectInput FFB recovery (including `DIERR_NOTDOWNLOADED`, USB re-enumeration without hijacking other FFB peripherals, healthy-streak status reset, and motionless grid `0.0` Nm torque holds); keeps native Le Mans Ultimate (`LMU_Data`) connected cleanly in menus while disconnecting immediately on process exit; relaxes Setup Shop `.sto` filename validation across Rust, UI, Edge Functions, and Postgres for real iRacing names while preserving strict path/device-name safety and personal-proof updates; suppresses post-race CoolDown and timed-Checkered fake fuel/pit calls while keeping lap-count races accurate; fixes 5s-ahead passing advice, rotates proactive defense lines, and silences Lone Qualify traffic/opponent Spotter chatter.
 
 ## TrackPro V2 2.26.335 - 2026-12-04 (beta)
@@ -312,8 +407,8 @@ For supervised testing. Includes everything in beta 2.26.327, beta 2.26.326, bet
 
 For supervised testing. Includes everything in beta 2.26.326, beta 2.26.325, and stable 2.26.324. Blip v0.303.
 
-- IL-2 Sturmovik: Great Battles Native Motion & Flight Haptics: adds full native dual-stream 50 Hz UDP telemetry support (`motiondevice` + `telemetrydevice` on UDP 34381) directly inside TrackPro Core so pilots get full motion platform cues, actuator haptics, and bass shaker effects without SimHub or external middleware.
-- Zero-Setup `startup.cfg` Auto-Configuration & Coexistence: automatically locates Steam and standalone IL-2 installs at startup and after IL-2 closes (never while `Il-2.exe` is running), backs up `data\startup.cfg`, enables both 50 Hz UDP feeds, coexists cleanly with SimShaker/SRS/TelemFFB via `addr1` chaining, and supports live split-port fallback when IL-2 is already running.
+- IL-2 Sturmovik: Great Battles Native Motion & Flight Haptics: adds full native dual-stream 50 Hz UDP telemetry support (`motiondevice` + `telemetrydevice` on UDP 34381) directly inside TrackPro Core so pilots get full motion platform cues, actuator haptics, and bass shaker effects without any other program.
+- Zero-Setup `startup.cfg` Auto-Configuration & Coexistence: automatically locates Steam and standalone IL-2 installs at startup and after IL-2 closes (never while `Il-2.exe` is running), backs up `data\startup.cfg`, enables both 50 Hz UDP feeds, coexists cleanly with other programs via `addr1` chaining, and supports live split-port fallback when IL-2 is already running.
 - Combat Hits, Ordnance & Grass Airfield Feel: drives WWII warbird piston/jet RPM and firing-order engine rumble, native IL-2 stall buffet, gunfire recoil, gear/flap clunks, touchdowns, smooth strut-load liftoff fade, real concrete-vs-grass airfield surface roughness from 50 Hz wheel pressure (suppressing parked headwind rumble while keeping slow tailwind taxiing alive), and discrete combat hits, flak/damage, bomb drops, and rocket launches across both motion actuators and bass shakers (`Impact / Collision`).
 - Safety Self-Checks, Haptics Honesty & Console Mode: wires `BankSignCheck` + `PitchSignCheck` safety parking, updates the Haptics page support matrix (with Spanish translations), keeps flight frames out of racing laps/coach/spotter, and adds IL-2 to Ambient window tracking and Console Mode.
 
@@ -416,7 +511,7 @@ For supervised testing. Includes everything in 2.26.316. Blip v0.295.
 - Blip can now tell which of his recorded calls is speaking when you ask what is talking, and calls them his own recorded lines. He had described them as a separate voice from outside TrackPro.
 - Saying it in your own words ("stop the lap guide", "turn that other voice off", "stop reading the corners") ends the calls even when Blip picks the wrong control. Blip's coaching, verdicts and answers go on.
 - League: the week's time trial (Blip's time to beat, on Home and the League page) shows every driver's name. A driver was listed as "TrackPro driver" unless lap sharing was switched on, and it is off unless a driver turns it on. Names come from the server, so every version shows them (the `20261123200000_league_time_trial_names.sql` migration is live since 2026-11-23). The lap sharing switch now says what it covers: whether other drivers can open, overlay and race your laps. League Night results and the time trial show your name either way.
-- Billing locks: Sim Coaches can lock a simulator whose bill is unpaid, from Admin → Billing locks. A lock covers a whole sim center, one rig, a customer account or one PC. A locked simulator cannot be used at all: a lock screen with the billing message and a reference code covers every monitor and cannot be closed, minimized or hidden; every sim and its launchers (Steam, Content Manager, SimHub and others) are closed and kept closed; pedals, motion, haptics, belts, wind and force feedback are off; and TrackPro starts itself again if it is ended and starts with Windows. It stays locked through restarts and without internet until it is released in the admin panel. A customer's lock never locks a sim center rig, and on a friend's PC it holds only while that customer is signed in. A "watch" can also require a PC to check in every few days. Needs the `20261123100000_billing_locks.sql` migration deployed.
+- Billing locks: Sim Coaches can lock a simulator whose bill is unpaid, from Admin → Billing locks. A lock covers a whole sim center, one rig, a customer account or one PC. A locked simulator cannot be used at all: a lock screen with the billing message and a reference code covers every monitor and cannot be closed, minimized or hidden; every sim and its launchers (Steam, Content Manager and others) are closed and kept closed; pedals, motion, haptics, belts, wind and force feedback are off; and TrackPro starts itself again if it is ended and starts with Windows. It stays locked through restarts and without internet until it is released in the admin panel. A customer's lock never locks a sim center rig, and on a friend's PC it holds only while that customer is signed in. A "watch" can also require a PC to check in every few days. Needs the `20261123100000_billing_locks.sql` migration deployed.
 
 ## TrackPro V2 2.26.316 - 2026-11-23 (beta)
 
@@ -3788,7 +3883,7 @@ Tonight's testing: check coach microphone/PTT, short spoken answers and HUD-off 
 
 ## TrackPro V2 2.26.27 - 2026-06-09
 
-- Added built-in Remote Support so Sim Coaches can help you directly on your sim PC: generate a one-time access code from the Remote Support page and read it to our team; no TeamViewer or other third-party tools needed.
+- Added built-in Remote Support so Sim Coaches can help you directly on your sim PC: generate a one-time access code from the Remote Support page and read it to our team; no other program needed.
 - Added a one-time guided setup for Remote Support with a single administrator approval; nothing extra appears on your PC afterwards.
 - Added an instant-access option so approved Sim Coaches staff can assist unattended rigs when you enable it.
 - Improved Remote Support reliability with live online status for support sessions.
