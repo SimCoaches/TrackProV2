@@ -1,8 +1,17 @@
 # Changelog
 
-## TrackPro V2 2.26.352 - 2026-12-23 (beta)
+## TrackPro V2 2.26.352 - 2026-12-24 (stable)
 
-For supervised beta testing. A larger build on beta 2.26.350 and stable 2.26.338 (**Blip v0.316**). It brings a new pedal driver, signed by Microsoft: if setup asks you to restart Windows, do it before you race.
+Stable release with everything from the betas since 2.26.338 (**Blip v0.316**). It was a beta on 2026-12-23. The list below is what is new since beta 2.26.350; the entries under it list the rest.
+
+**Setup Shop is free for every TrackPro account, with or without a plan.**
+
+After you update:
+
+- Pedals: this update installs a new pedal driver, signed by Microsoft. If TrackPro runs your pedals, restart Windows once, then press every pedal to check it before you race.
+- Motion rigs: press Enable once. From then on, motion starts by itself when you are in the car. Disable or an E-stop keeps it off.
+
+What is new:
 
 - You no longer need to know the turn numbers. Blip says where the corner is: "Next corner, Turn 3, brake earlier". When another corner comes first, he says "After this one" or "After the next corner". You can turn it off under "Say which corner is next".
 - When Blip corrects you after a corner, he now says it again the next time you get there, while you can still do something about it.
@@ -48,7 +57,6 @@ For supervised beta testing. A larger build on beta 2.26.350 and stable 2.26.338
 - Every Race Pass look for overlays is redrawn, smoke and fire included. Overlays no longer have hard cut edges, and they no longer flash on and off.
 - Your race overlays now work in OBS: all of them in one source, placed as on your screen, or one source per overlay. Switch it on under Overlays, OBS. With OBS connected, TrackPro adds them to your scene for you, or you copy a link.
 - Watching another car in a replay never counts as your own laps. Showing overlays in replays works in iRacing, AC EVO and F1.
-- Setup Shop is free for every TrackPro account, with or without a plan.
 - See a paid feature running before you pay for it: press See it live on a locked feature to try it on sample data, or copy a link that shows it to a friend.
 - My Features asks before it builds. When your words don't say where something should show up, it asks up to three short questions first. It shows how much of this month's building you have left, says up front when a feature needs more than that, and your monthly limit no longer stops a build that has started.
 - Share your screen in TrackPro's own voice channels, and press Watch to see someone else's. Free accounts share in 720p, Blip GO and up also in 1080p.
@@ -63,7 +71,7 @@ For supervised beta testing. A larger build on beta 2.26.350 and stable 2.26.338
 - Driving help in Assetto Corsa: Easy, Some help or Like the real car in one click, or set gears, clutch, ABS, traction and stability control, damage, tire wear and fuel yourself. TrackPro saves it in the game's own settings.
 - Race online in Assetto Corsa: see who is on each server, how far away it is and which cars are free, then join from TrackPro. If a server turns you away, TrackPro tells you why.
 - Host your own Assetto Corsa session, run by your own PC, for free: pick the track, the cars and a free drive, race or race weekend, and press Start and drive. TrackPro sets up the server, Windows Firewall and your router.
-- Send your friends one invite and they join with a click, password included. They need this beta too. TrackPro tells you whether people outside your home can reach you, and what to do if they can't.
+- Send your friends one invite and they join with a click, password included. They need this version too. TrackPro tells you whether people outside your home can reach you, and what to do if they can't.
 - While it runs you see who is on and their laps, and you can start the next session, send a message or remove a driver. Keep it for friends or put it on the game's public list.
 - Add cars, tracks and liveries to Assetto Corsa by dropping the download on TrackPro. You see what is in it first, and you can take it out again at any time. Programs inside a download are never run or added.
 - Settings for Assetto Corsa: pick Smooth, Balanced or Best looking in one click, or set every picture and sound setting yourself. Your own mix is kept, so you can go back to it.
@@ -79,7 +87,7 @@ For supervised beta testing. A larger build on beta 2.26.350 and stable 2.26.338
 - Opening a replay, joining after a booking and the pit box button have not been tried in the real game yet.
 - To see it, turn on Assetto Corsa under Additional Features.
 
-Beta limits:
+Good to know:
 
 - Checked in tests and on recorded laps, not on a rig yet.
 - USB pedal sets from other makers were not tried on the real pedals yet. After "Use TrackPro", assign those again in each game, and check all of them before you race. "Keep my pedal software" puts everything back.
