@@ -1,5 +1,72 @@
 # Changelog
 
+## TrackPro V2 2.26.353 - 2026-12-26 (beta)
+
+For supervised beta testing. **Blip v0.317**. Everything about Blip here was checked in tests and on recorded laps. Nobody has driven it in the sim yet.
+
+**Blip now has one brain for your corners.** Until now many separate parts of him each picked something to say, and they got in each other's way. Now one part looks at the whole corner, finds what is really costing you time and decides what to say. In practice you'll notice:
+
+- Before a corner he tells you what you did there last lap, then what to change: "Next corner, you braked too early last lap. Brake later."
+- After a corner he tells you what happened, what you did and how to fix it. That includes understeer.
+- More of what he says is something to change. He no longer reads out targets for corners you already drive well. Ask for the lap guide if you want them.
+- As long as there is a faster lap to learn from, he keeps coaching you. When he can't tell what cost you the time, he says where it went and doesn't guess.
+- He goes deeper when a mistake comes back: what it does, what it costs and how much to change. The same mistake at several corners is said once, and he doesn't say the same sentence twice in a row.
+- Quick drivers hear the speed a mistake cost them, and what they gained when they fixed it.
+- He looks for the cause, not only what it looks like. When you run out of braking because you turned in late, he talks about the turn-in.
+- He stays with one thing until you have it. When you do, he tells you. When it made no difference, he drops it and tries something else.
+- Get a corner wrong that you had right, and you hear it straight after that corner, with what to change.
+- When you've tried something twice and you're still short, he says how much: "Next time, brake 15 meters later."
+- The corners that cost you the most time come first.
+- In the rain he never measures you against a dry lap. The guidance overlays don't show dry braking points in the rain either.
+
+Also new:
+
+- With "Name every corner" on, Blip now says the name far more often at the end of a long straight, before you brake. Until now he often left it out there. The same goes for "which one is Turn 8?".
+- A corner's name now lets coaching go first. It takes the place of a tip for that corner less often.
+- On paid plans with conversation, Blip starts by himself when you go on track. Switch that off on his page and he stays off.
+- Where he starts by himself, he switches off after ten minutes parked with nobody talking to him, so he doesn't use up your time. He comes back when you drive out again. Standing on track, as on the grid, never counts as parked.
+- Blip now has recordings for thousands of sentences he used to leave out: lap times and gaps, fuel and strategy, the session debrief, tyres, Driver Lab and much more. In all six voices.
+- In practice, Blip now talks about understeer while you drive. When the front pushes wide and it costs you time, he tells you after the corner, or before that corner on the next lap, with one thing to change: less steering, a little slower before you turn in, or opening the wheel sooner on exit. After you try it, he can tell you whether the front held. If it didn't, he gives you the other fix. He only brings it up when it is clear, so it won't be every lap.
+- Every drill result is now said out loud, also on short laps.
+- The lines he may need right after a corner are loaded when he starts, so the first mistake at a new corner gets an answer sooner.
+- When Blip tells you your lap time, he waits for a stretch of road where the whole sentence fits, so he talks into your braking less.
+- Blip's offer of a lap without calls now also comes on short laps.
+
+Spotter:
+
+- The warning for a corner that has caught you out twice is now one natural sentence: "Careful into this next one, it's caught you out twice."
+
+Ambient lighting:
+
+- New: session colours. While you're out of the car, your lights hold one colour in practice and another in qualifying. They flash when the session changes, and when it's time to grid for the race. You pick every colour. Turn it on under Racing alerts on the Ambient Lighting page.
+- New (beta): Hubspace colour lights can show your session colours. Sign in to Hubspace on the Ambient Lighting page and pick your lights. They hold your practice or qualifying colour, then turn to your grid colour when it's time to grid. They work over the internet, so a change can take a few seconds.
+
+Assetto Corsa:
+
+- After TrackPro's frame rate test, your own race settings come back. Until now the game's test race stayed in their place, with yours saved next to it.
+- The game no longer freezes while loading when another program started TrackPro in a certain way.
+- Event Mode now really puts the car back in its pit box between drivers, ready to drive. Until now the game ignored the key, because it has to be held down.
+- "Set it up" in Event Mode's settings also gives Assetto Corsa a key for restarting the session when it has none.
+
+Event Mode:
+
+- The waiting screen, "Session Complete" and the video before a session open again. In earlier versions they could stay away without a message.
+- When a driver's turn starts, the game comes to the front by itself. Nobody has to click on it first.
+
+Phone:
+
+- A phone signed in to the same TrackPro account as this PC now links by itself. No code needed. The code still works, and you can remove a phone on the PC at any time.
+
+Overlays:
+
+- In rFactor 2 and Le Mans Ultimate, the marks on Track Map, Reference Trace and Corner View no longer blink out for a moment.
+- Blip's card goes back to where you put it after you change the Windows display scale.
+
+Good to know:
+
+- TrackPro now records which pages of the app are open and for how long, so we can see what gets used. It is saved with your account. Page names and times only: no messages, addresses or location.
+- Not tried on real hardware or in a running sim yet: Blip's new coaching, the session colours on real lights, a phone linking without a code, and the rFactor 2 and Le Mans Ultimate overlay fix. If something feels wrong, tell us with the bug button at the top of TrackPro.
+
 ## TrackPro V2 2.26.352 - 2026-12-24 (stable)
 
 Stable release with everything from the betas since 2.26.338 (**Blip v0.316**). It was a beta on 2026-12-23. The list below is what is new since beta 2.26.350; the entries under it list the rest.
