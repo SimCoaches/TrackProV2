@@ -1,5 +1,25 @@
 # Changelog
 
+## TrackPro V2 2.26.354 - 2026-12-26 (beta)
+
+Small fix build on beta 2.26.353. **Blip v0.318**. Checked in tests and against two recorded races. It has not been driven in the sim yet.
+
+Fuel and pit calls:
+
+- Blip and the Spotter no longer call you in when your fuel makes the finish. In races on the clock they often counted one lap too many, so "Box, box, box" could come with a lap of fuel to spare.
+- They work out where the race really ends: when the overall leader crosses the line after the clock runs out, also when a faster class is leading.
+- A tiny shortage you can save by lifting a little early is no longer a reason to stop.
+- "The pit window is open", "Window is nearly closed" and "Box, box, box" are each said once a stint. They come back after you refuel.
+- Say "no more fuel calls" and both Blip and the Spotter stop them for this session, until you ask for them again. Before, only the Spotter stopped.
+- Ask for your fuel before start/finish and you now get it there every lap, with the figure. Until now that could end up at the last corner.
+- rFactor 2 and Le Mans Ultimate: races over a set number of laps now get fuel and pit calls, and the laps to go. Until now they had none. Laps you won't drive because the leader laps you are taken off.
+- rFactor 2: fixed a case where Blip could forget, in the middle of a race, how much fuel you use per lap.
+
+Good to know:
+
+- Not driven yet: a race on the clock with a faster class in front, a race where a stop is really needed, and a race over laps in rFactor 2 or Le Mans Ultimate. If a fuel or pit call is wrong, tell us the lap with the bug button at the top of TrackPro.
+- After the clock reaches zero there are no new fuel calls until the flag.
+
 ## TrackPro V2 2.26.353 - 2026-12-26 (beta)
 
 For supervised beta testing. **Blip v0.317**. Everything about Blip here was checked in tests and on recorded laps. Nobody has driven it in the sim yet.
