@@ -1,5 +1,38 @@
 # Changelog
 
+## TrackPro V2 2.26.355 - 2026-12-27 (beta)
+
+Better corner coaching, on top of beta 2.26.354. **Blip v0.319**. We replayed four of Blip's own drives and 14 recorded driver sessions through the coach, and checked what he said against the recordings. It has not been driven in the sim yet.
+
+Blip on your corners:
+
+- One off no longer costs you the rest of the lap. Until now, when the sim marked a lap as invalid, Blip stopped judging every corner after that point. Now he leaves out the corner where it happened and picks up again once you are back at speed.
+- "Last lap didn't count." is said once while it keeps happening, not every lap.
+- New: he tells you when you never got to full throttle on the way out and the faster lap did. Before, you only heard that you were down on speed there.
+- After two tries at braking pressure or corner speed that fell short, he says how much: "Less brake pressure. About 70 percent brake." Until now he only did that for braking points and other places on the track.
+- A slide you fixed is over. He no longer keeps asking you to be gentler with the throttle on laps where the car didn't slide, and he only says you improved when the slide really got smaller.
+- A slide on the way in is no longer taken for a late turn-in, and a quick dab on the brake is no longer taken for the moment you release it.
+- "You still did this" is only said when you really did.
+
+Assetto Corsa racing line:
+
+- The TrackPro Line for Assetto Corsa shows arrows on the road when you drive offline with Custom Shaders Patch: green for throttle, yellow to lift, red to brake. The colors follow your own speed. Press Alt+L to show or hide it.
+- Pick your own key or wheel button for it, under Settings, Wheel buttons & keys, or next to the track you picked.
+- It stays off online. The braking and speed targets are estimates.
+
+USB devices:
+
+- TrackPro no longer keeps asking every USB device on your PC for its name. Without pedals connected in TrackPro it did that every two seconds, also while you drove. One driver with many USB devices saw their wheel disconnect and a screen flicker with TrackPro open. This may be why, but we have not confirmed it on their PC yet.
+- The log now says which USB device left or came back, so a dropout like that can be traced.
+
+Not checked yet:
+
+- The new coaching, by a driver. A good test is five laps with one off on lap 2 and one long exit where you don't use full throttle.
+- The TrackPro Line with your own wheel button while you drive.
+- If your wheel or a USB screen dropped out with TrackPro open: does it still happen?
+
+If Blip says something about a corner that isn't true, tell us the lap and the corner with the bug button at the top of TrackPro.
+
 ## TrackPro V2 2.26.354 - 2026-12-26 (beta)
 
 Small fix build on beta 2.26.353. **Blip v0.318**. Checked in tests and against two recorded races. It has not been driven in the sim yet.
