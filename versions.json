@@ -1,7 +1,11 @@
 {
   "_readme": "Curated per-version status shown in TrackPro's in-app Beta Channel version list (Settings). Statuses: 'recommended' | 'testing' | 'buggy'. Defaults when a version is absent here: stable releases show 'recommended', pre-releases show 'testing'. Add an entry to override — e.g. mark a beta 'buggy' the moment a field report confirms a real problem, with a short honest note. Synced to the public repo by scripts/publish-update-release.ps1 on every publish; the app fetches it raw from the public repo's main branch.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "versions": {
+    "2.26.356": {
+      "status": "testing",
+      "note": "Builds on 2.26.355 (Blip v0.320): one long hold of the talk button no longer turns Blip off, he asks for a second one, on Blip GO too. Say \"Blip, turn off\" and he goes off, or \"Stop coaching me\" and only the tips stop. The Blip overlay has an on/off switch, and the Blip 0.9 page stays closed once you close it. Checked in tests and on recorded drives, not driven in the sim yet."
+    },
     "2.26.355": {
       "status": "testing",
       "note": "Builds on 2.26.354 (Blip v0.319): one off no longer stops Blip from coaching the rest of the lap, he tells you when you never got to full throttle, and he says how much for braking pressure and corner speed. Also a racing line with throttle and braking colors for Assetto Corsa, offline. Checked on recorded drives, not driven in the sim yet."
