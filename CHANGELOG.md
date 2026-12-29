@@ -1,8 +1,10 @@
 # Changelog
 
-## TrackPro V2 2.26.356 - 2026-12-28 (beta)
+## TrackPro V2 2.26.356 - 2026-12-28 (stable)
 
-You decide when Blip talks, on top of beta 2.26.355. **Blip v0.320**. Checked in tests and on recorded driver sessions. It has not been driven in the sim yet.
+Stable release with everything from the betas since 2.26.352 (**Blip v0.320**). It was a beta first. The biggest change since 2.26.352: Blip has one brain for your corners. He tells you what you did there last lap and what to change, and after the corner what happened and how to fix it. The list below is what is new since beta 2.26.355; the entries under it list the rest.
+
+On paid plans with conversation, Blip now starts by himself when you go on track. Switch that off on his page and he stays off.
 
 Turning Blip on and off:
 
@@ -28,9 +30,9 @@ Also:
 
 - Car makers' logos in the Standings and Relative overlays and in the pit wall, now with Mercedes and AMG. In iRacing.
 
-Not checked yet:
+Good to know:
 
-- All of this by a driver in the sim. A good test: hold the talk button for five seconds twice, bring him back, then say "Stop coaching me" and "Start coaching me".
+- This version and the betas under it were checked in tests and on recorded laps and races. They have not been tried much in a real session yet. If Blip goes off or goes quiet when you didn't ask for it, or says something about a corner that isn't true, tell us with the bug button at the top of TrackPro.
 
 ## TrackPro V2 2.26.355 - 2026-12-27 (beta)
 
