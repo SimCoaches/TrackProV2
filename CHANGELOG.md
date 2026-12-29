@@ -1,5 +1,34 @@
 # Changelog
 
+## TrackPro V2 2.26.357 - 2026-12-29 (beta)
+
+More wheels work with TrackPro, on top of 2.26.356. **Blip v0.321** (only his talk button changed). Checked in tests and against descriptions of 79 wheels, bases and shifters that drivers own. Nothing here has been tried on a real wheel yet.
+
+Every button and key can be assigned:
+
+- Every button on your wheel, also above number 32, and every D-pad direction can be a TrackPro button: talking to Blip, the overlays, the voice chat and the rest. Until now no D-pad worked at all.
+- It doesn't matter which wheel or base you have. If Windows sees the button, TrackPro does. That goes for Logitech, Thrustmaster, Fanatec, MOZA, Simagic, Simucube, Asetek, CAMMUS, PXN and others.
+- Number pad and symbol keys now work while a game has the keyboard. If you assigned a number pad digit before, set it once more.
+- Thrustmaster wheels show their real name instead of a code.
+- Good to know: Escape and Fn can't be assigned. A D-pad may need two presses the first time.
+
+Rev lights on more wheels:
+
+- Logitech G PRO, RS50, G923 for Xbox and PC, and G27.
+- Thrustmaster T128, T248, T248R, T598 and T818, and older bases with a rim that has lights, like the SF1000. On a T248 and T248R the screen shows gear, rpm and speed too. Also the Ferrari 488 Challenge rim of the TS-PC.
+- An older Fanatec base like the CSL Elite now tells TrackPro which rim is on it, so the P1 and WRC rims get the right lights, also after you swap rims.
+- They stay off until you turn them on: Wheel Studio, pick your wheel, turn LEDs on.
+- The newer Logitech wheels and the Thrustmaster wheels choose their own colors. TrackPro sets how many lights are on.
+- iRacing, ACC, AC EVO, AC Rally, Le Mans Ultimate, F1, Automobilista 2, RaceRoom, Forza and the truck sims light Thrustmaster wheels themselves, so TrackPro stays out of the way there. It lights them in Assetto Corsa, rFactor 2 and BeamNG.
+- The Logitech G920 and the Thrustmaster T300, TX, T150, TMX, T-GT and TS-XW have no rev lights of their own, so there is nothing to turn on.
+
+Please check this first:
+
+- Logitech G PRO, RS50 or G923 for Xbox: drive a few laps with the lights on. If your force feedback ever cuts out, turn LEDs off for that wheel in Wheel Studio and tell us.
+- Thrustmaster T598: if the gear or engine effects feel wrong with the lights on, do the same.
+
+Something not right with your wheel? Tell us with the bug button at the top of TrackPro, and say which wheel, base and game.
+
 ## TrackPro V2 2.26.356 - 2026-12-28 (stable)
 
 Stable release with everything from the betas since 2.26.352 (**Blip v0.320**). It was a beta first. The biggest change since 2.26.352: Blip has one brain for your corners. He tells you what you did there last lap and what to change, and after the corner what happened and how to fix it. The list below is what is new since beta 2.26.355; the entries under it list the rest.
