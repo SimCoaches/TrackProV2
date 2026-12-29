@@ -1,5 +1,37 @@
 # Changelog
 
+## TrackPro V2 2.26.356 - 2026-12-28 (beta)
+
+You decide when Blip talks, on top of beta 2.26.355. **Blip v0.320**. Checked in tests and on recorded driver sessions. It has not been driven in the sim yet.
+
+Turning Blip on and off:
+
+- One long hold of the talk button no longer turns him off, and the same goes for Blip GO. He asks you to hold it again, and only the second hold does it. Some drivers turned him off without noticing, because their microphone was silent while they talked.
+- Say "Blip, turn off" and he goes off right away. He says "Blip is off. Press your talk button to bring me back."
+- Say "Stop coaching me" and the driving tips stop. He still answers your questions and makes the fuel and pit calls, and the Spotter stays on. "Start coaching me" brings the tips back.
+- The Blip overlay has a real on/off switch: green when he is on, gray when he is off. One click.
+- When you bring him back, the calls before corners come back too. Until now they stayed off for the rest of the session.
+- The spoken requests work in English. In other languages use the switch or hold the talk button twice.
+
+Blip's calls:
+
+- The call before turn 1 no longer comes twice around the finish line.
+- "Quicker than where you started" now compares with your first clean laps together, not with one slow lap.
+- He only says to reset a lap when you are really off your pace.
+
+Pages that kept coming back:
+
+- The Blip 0.9 page stays closed once you close it, on all your PCs. It now shows version 0.9.2 with its own numbers. The free Blip GO days are still there, on the Blip page.
+- The question about custom numbers in the Paint Studio stays closed too.
+
+Also:
+
+- Car makers' logos in the Standings and Relative overlays and in the pit wall, now with Mercedes and AMG. In iRacing.
+
+Not checked yet:
+
+- All of this by a driver in the sim. A good test: hold the talk button for five seconds twice, bring him back, then say "Stop coaching me" and "Start coaching me".
+
 ## TrackPro V2 2.26.355 - 2026-12-27 (beta)
 
 Better corner coaching, on top of beta 2.26.354. **Blip v0.319**. We replayed four of Blip's own drives and 14 recorded driver sessions through the coach, and checked what he said against the recordings. It has not been driven in the sim yet.
