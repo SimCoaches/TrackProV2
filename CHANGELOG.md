@@ -1,5 +1,64 @@
 # Changelog
 
+## TrackPro V2 2.26.359 - 2026-12-30 (beta)
+
+A big round of work on motion rigs, on top of 2.26.358. Blip is the same as there (**Blip v0.322**). Checked in thousands of tests with a pretend controller. **None of the motion changes have been tried on a real rig yet.** If you depend on your rig every day, wait for a later version.
+
+Before you drive with motion on this beta:
+
+- Keep the seat empty the first time, and a hand on your E-stop. Test each motor and each axis from Motion setup, then drive a slow lap.
+- If you turned on Inv for pitch or roll to make Assetto Corsa, ACC or F1 lean the right way, turn it off again. TrackPro now gets it right by itself.
+
+Leaning the right way:
+
+- On banked corners in Assetto Corsa and ACC, and on hills in F1, the rig leaned the wrong way. That is fixed. On flat roads and in iRacing it leans the same as before.
+- In Assetto Corsa, ACC, AC EVO, AC Rally and F1, TrackPro learns the shape of each track once more, so hills and banks come back after a lap.
+- Slides now step out of the turn, both ways. The front slide stays still in iRacing.
+
+Setting up and testing:
+
+- Every rig can test each motor and each axis, and you see why when a test or motion doesn't start.
+- Park position: choose where your rig rests when you stop motion, for example low so you can climb in. For rigs with a lift in every corner on a Thanos controller. It is off until you turn it on, and TrackPro changes nothing in your controller.
+- With a park position on, an E-stop holds the rig exactly where it is, also away from the middle. Press Stop at the PC to clear it.
+- Thanos AMC now has everything the Thanos 4U has: moving the rig by hand, the full travel check and the response test.
+- The full travel check only moves the lifts. Slides and surge stay in the middle.
+- TrackPro looks for your controller again at every connect, so another USB port is fine.
+- After an E-stop while driving, or a cable that came loose, Enable can wait up to 30 seconds with a countdown, so the rig never jumps.
+- Rigs with slides or surge: Motion setup asks what each motor moves and which way. Most of them need that once before motion turns on again. The RS Ultimate and Vero still turn on, and ask you to check which way the slides go.
+- DOF Reality seats: run Motion setup once more. TrackPro now asks which way each motor turns.
+
+New rigs:
+
+- Stewart platforms with six straight legs, on a Thanos AMC or a VNM controller.
+- VN Motion's The Full Monty, on either controller.
+- You measure the platform and TrackPro finds each leg, one at a time. Motion stays off until both are done and the numbers fit.
+- Not yet: platforms moved by turning arms, like the DOF Reality H6 and P6.
+
+Something not right with your rig? Stop motion first, then tell us with the bug button at the top of TrackPro, and say which rig, controller and game.
+
+## TrackPro V2 2.26.358 - 2026-12-30 (beta)
+
+Blip's coaching gets four changes, on top of 2.26.357. **Blip v0.322**. Checked on recorded drives and in tests. Nobody has driven a race with it yet, so tell us how it feels.
+
+What is new in Blip:
+
+- Fewer tips get lost. When there is no room to tell you a change after a corner, Blip keeps it for the next lap and says it before that corner if there is room.
+- Fewer wrong calls. Before he says you did something wrong, he checks your own quicker laps through that corner. If you did even more of it on those laps, he doesn't blame it.
+- One reminder a lap in races. Before the corner that costs you the most time he reminds you what to change, only when no car is within 4 seconds and the Spotter is quiet. Corners you drive in traffic no longer count in his coaching.
+- On paved ovals he now also talks before the next corner.
+- A mix-up fixed. When Blip's own trained model found you were late on the power, Blip read it as "be gentler on the throttle". It now counts for getting on the power sooner. The model can also back up less brake pressure and turning in sooner. This changes only a few tips.
+
+Good to know:
+
+- On your first laps there are no quicker laps of your own to check against yet.
+- In close racing you may go many laps without a reminder. That is on purpose.
+- When the game doesn't tell TrackPro where the other cars are, there are no reminders in races.
+
+Please try this first:
+
+- Drive a race with Blip on. Did the reminder come early enough, and was it about the right corner? Did he ever talk with a car close to you?
+- Tell us with the bug button at the top of TrackPro, and say which game, car and track.
+
 ## TrackPro V2 2.26.357 - 2026-12-29 (beta)
 
 More wheels work with TrackPro, on top of 2.26.356. **Blip v0.321** (only his talk button changed). Checked in tests and against descriptions of 79 wheels, bases and shifters that drivers own. Nothing here has been tried on a real wheel yet.
