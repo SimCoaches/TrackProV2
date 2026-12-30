@@ -1,7 +1,15 @@
 {
   "_readme": "Curated per-version status shown in TrackPro's in-app Beta Channel version list (Settings). Statuses: 'recommended' | 'testing' | 'buggy'. Defaults when a version is absent here: stable releases show 'recommended', pre-releases show 'testing'. Add an entry to override — e.g. mark a beta 'buggy' the moment a field report confirms a real problem, with a short honest note. Synced to the public repo by scripts/publish-update-release.ps1 on every publish; the app fetches it raw from the public repo's main branch.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "versions": {
+    "2.26.359": {
+      "status": "testing",
+      "note": "Builds on beta 2.26.358 (Blip v0.322): motion rigs lean the right way on banked corners in Assetto Corsa and ACC and on hills in F1, every rig can test each motor and axis, you can choose where a Thanos rig parks, and Stewart platforms with six straight legs work on a Thanos AMC or VNM controller, VN Motion's The Full Monty included. Checked in tests only: none of the motion changes have been tried on a real rig yet, so keep the seat empty and a hand on your E-stop the first time. If you turned on Inv to correct Assetto Corsa, ACC or F1, turn it off again."
+    },
+    "2.26.358": {
+      "status": "testing",
+      "note": "Builds on 2.26.357 (Blip v0.322): Blip keeps a tip for the next lap when there was no room to say it, checks a call against your own quicker laps before he blames you, reads his own model right when it asks for power sooner, and gives one reminder a lap in races when no car is close. Checked on recorded drives, nobody has driven a race with it yet. It also has the wheel buttons and rev lights of 2.26.357: if force feedback cuts out on a G PRO, RS50 or G923 for Xbox, turn LEDs off for that wheel."
+    },
     "2.26.357": {
       "status": "testing",
       "note": "Builds on stable 2.26.356 (Blip v0.321): every button and D-pad direction on any wheel can be assigned, number pad and symbol keys work in games, and there are rev lights for Logitech G PRO, RS50, G923 for Xbox and G27, the Thrustmaster T128, T248, T598 and T818, and older Fanatec bases with a P1 or WRC rim. Checked in tests, not tried on a real wheel yet. If force feedback cuts out on a G PRO, RS50 or G923 for Xbox, turn LEDs off for that wheel."
