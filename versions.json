@@ -2,6 +2,10 @@
   "_readme": "Curated per-version status shown in TrackPro's in-app Beta Channel version list (Settings). Statuses: 'recommended' | 'testing' | 'buggy'. Defaults when a version is absent here: stable releases show 'recommended', pre-releases show 'testing'. Add an entry to override — e.g. mark a beta 'buggy' the moment a field report confirms a real problem, with a short honest note. Synced to the public repo by scripts/publish-update-release.ps1 on every publish; the app fetches it raw from the public repo's main branch.",
   "updated": "2026-12-31",
   "versions": {
+    "2.26.363": {
+      "status": "testing",
+      "note": "Builds on beta 2.26.362 (Blip v0.322): the Pedals page scrolls as one page again, throttle, brake and clutch sit side by side, and the list of pedals on your PC is one line. Checked in tests and with pretend pedals, not yet with real ones. It has everything from 2.26.362, 2.26.361, 2.26.360 and 2.26.359 too, and their warnings: with a motion rig keep the seat empty and a hand on your E-stop the first time."
+    },
     "2.26.362": {
       "status": "testing",
       "note": "Builds on beta 2.26.361 (Blip v0.322): Motion setup has kits for the Vero Champion, Champion GT and Champion GTR. Checked with a pretend controller only: no Vero rig has run on TrackPro yet, so keep the seat empty and a hand on your E-stop the first time. Without a Vero rig, nothing changes compared to 2.26.361. It has everything from 2.26.360 and 2.26.359 too, and their warnings."
