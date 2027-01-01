@@ -1,5 +1,16 @@
 # Changelog
 
+## TrackPro V2 2.26.361 - 2026-12-31 (beta)
+
+A test build for the Sim Coaches team. **Nothing changes for drivers compared to 2.26.360**, so there is no need to update if 2.26.360 works for you. Blip is the same (**Blip v0.322**).
+
+Everything from 2.26.360 is included, and so are its warnings. None of these have been tried on a real wheel, on a rig or in a race yet:
+
+- Force feedback from TrackPro comes back sooner after a light hit. Hold the wheel with your thumbs outside the spokes the first time. If it ever snaps or pulls hard after a hit, turn force feedback off in TrackPro and tell us with the bug button.
+- Shakers and motion follow RaceRoom. With a motion rig, keep the seat empty the first time and a hand on your E-stop.
+- Coming from 2.26.356 or older, you also get the motion changes of 2.26.359. Keep the seat empty the first time, a hand on your E-stop, and test each motor from Motion setup. If you turned on Inv to correct Assetto Corsa, ACC or F1, turn it off again. If you depend on your motion rig every day, wait for a later version.
+- If force feedback cuts out on a G PRO, RS50 or G923 for Xbox, turn LEDs off for that wheel.
+
 ## TrackPro V2 2.26.360 - 2026-12-31 (beta)
 
 Force feedback comes back sooner after a light hit, the Spotter gets new calls, and TrackPro moves your hardware in RaceRoom. Blip is the same as in 2.26.359 (**Blip v0.322**). Checked in thousands of tests. **None of this has been tried on a real wheel, on a rig or in a race yet.**
