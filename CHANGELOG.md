@@ -1,5 +1,32 @@
 # Changelog
 
+## TrackPro V2 2.26.362 - 2026-12-31 (beta)
+
+Vero Champion rigs can be set up in TrackPro. Blip is the same as in 2.26.361 (**Blip v0.322**). Checked in thousands of tests with a pretend controller. **No Vero rig has run on TrackPro yet, Champion or Legend.**
+
+No Vero rig? Then nothing changes for you compared to 2.26.361.
+
+Vero Champion:
+
+- Three new kits in Motion setup: Vero Champion (75 mm), Champion GT (100 mm) and Champion GTR (150 mm), on the PT-Actuator USB-CAN controller. TrackPro homes and moves the four lifts.
+- The Vero card that said "Vendor SDK Required" is gone. It was wrong.
+- The controller can't tell TrackPro which motors your rig has, so pick the kit that matches it: a Champion has four lifts, a Legend has four lifts and a moving base.
+- Some older Vero rigs have a Thanos AMC box. For those, choose Thanos AMC Universal.
+
+The first run on a Vero rig:
+
+- Keep the seat empty, a hand on your E-stop, and everyone clear of the rig. All four lifts move when it homes, on every start.
+- Test each motor from Motion setup, then drive one slow lap.
+- If you change the controller or cancel a setup, open the Motion page once before you start motion from Console Mode or your phone. TrackPro checks there which Vero kit you have.
+- If anything moves the wrong way or stops, press the bug button and tell us what the rig did.
+
+Everything from 2.26.361 and 2.26.360 is included, and so are their warnings. None of these have been tried on a real wheel, on a rig or in a race yet:
+
+- Force feedback from TrackPro comes back sooner after a light hit. Hold the wheel with your thumbs outside the spokes the first time. If it ever snaps or pulls hard after a hit, turn force feedback off in TrackPro and tell us with the bug button.
+- Shakers and motion follow RaceRoom. With a motion rig, keep the seat empty the first time and a hand on your E-stop.
+- Coming from 2.26.356 or older, you also get the motion changes of 2.26.359. Keep the seat empty the first time, a hand on your E-stop, and test each motor from Motion setup. If you turned on Inv to correct Assetto Corsa, ACC or F1, turn it off again. If you depend on your motion rig every day, wait for a later version.
+- If force feedback cuts out on a G PRO, RS50 or G923 for Xbox, turn LEDs off for that wheel.
+
 ## TrackPro V2 2.26.361 - 2026-12-31 (beta)
 
 A test build for the Sim Coaches team. **Nothing changes for drivers compared to 2.26.360**, so there is no need to update if 2.26.360 works for you. Blip is the same (**Blip v0.322**).
