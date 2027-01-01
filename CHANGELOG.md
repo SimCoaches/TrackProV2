@@ -1,5 +1,24 @@
 # Changelog
 
+## TrackPro V2 2.26.363 - 2026-12-31 (beta)
+
+The Pedals page scrolls as one page again, and throttle, brake and clutch sit side by side. Blip is the same as in 2.26.362 (**Blip v0.322**). Checked in tests and with pretend pedals, not yet with real ones.
+
+Pedals page:
+
+- The whole page scrolls. Before, only the pedals at the bottom did, in a small strip, and the clutch could be cut off.
+- Throttle, brake and clutch fit next to each other in the normal window size.
+- "Pedals on this PC" is now one line. Press Change to pick who runs your pedals, and it closes again once you have picked. What TrackPro runs does not change with this update.
+- The pre-flight bar at the top of the Hardware pages is one line too. It still shows anything that needs attention. Click it to see everything.
+
+Everything from 2.26.362, 2.26.361 and 2.26.360 is included, and so are their warnings. None of these have been tried on a real wheel, on a rig or in a race yet:
+
+- Vero Champion, Champion GT and Champion GTR kits in Motion setup: no Vero rig has run on TrackPro yet. Keep the seat empty, a hand on your E-stop and everyone clear the first time. All four lifts move when it homes, on every start.
+- Force feedback from TrackPro comes back sooner after a light hit. Hold the wheel with your thumbs outside the spokes the first time. If it ever snaps or pulls hard after a hit, turn force feedback off in TrackPro and tell us with the bug button.
+- Shakers and motion follow RaceRoom. With a motion rig, keep the seat empty the first time and a hand on your E-stop.
+- Coming from 2.26.356 or older, you also get the motion changes of 2.26.359. Keep the seat empty the first time, a hand on your E-stop, and test each motor from Motion setup. If you turned on Inv to correct Assetto Corsa, ACC or F1, turn it off again. If you depend on your motion rig every day, wait for a later version.
+- If force feedback cuts out on a G PRO, RS50 or G923 for Xbox, turn LEDs off for that wheel.
+
 ## TrackPro V2 2.26.362 - 2026-12-31 (beta)
 
 Vero Champion rigs can be set up in TrackPro. Blip is the same as in 2.26.361 (**Blip v0.322**). Checked in thousands of tests with a pretend controller. **No Vero rig has run on TrackPro yet, Champion or Legend.**
