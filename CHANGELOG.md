@@ -1,5 +1,40 @@
 # Changelog
 
+## TrackPro V2 2.27.2 - 2027-01-01 (beta)
+
+Tell Blip what the car does, and he builds your next setup and puts it in iRacing. Assetto Corsa gets drag racing, rain, snow and ice. TrackPro versions are now 2.27. This is **Blip v0.323**. **Nobody has used the setup building in iRacing yet:** it is checked in tests only.
+
+Build a setup with Blip:
+
+- Say what the car does, for example "it pushes mid-corner, build me a setup for that". Blip makes a new setup file from the one you have loaded and tells you what he changed. Your own file is never replaced.
+- iRacing cannot load a setup by itself. In the garage, open My Setups, then TrackPro, and load the new file.
+- Drive at least 3 clean laps, in the same session as your laps on the old setup. Then tell Blip how it feels, or ask "did it work?". Blip and the Setup Shop page show what your laps say. A few laps often are not enough to tell, and then he says so.
+- The next change builds on the setup you have loaded. If you changed it in the garage, save it there first.
+- For Blip Starter and higher, trials included. iRacing only, and not in fixed setup sessions.
+
+Setup Shop:
+
+- Every setup is still free: click Put in iRacing.
+- Setups that go in and stay up to date by themselves now need Blip GO or higher. Without it, TrackPro tells you once when there is a setup for the car and track you are driving, and when the one you use has changed. You can turn that off in Setup Shop. Nothing already in your iRacing folder is removed.
+
+Assetto Corsa:
+
+- Assetto Corsa is in the menu for everyone now, no longer under Additional Features. A free TrackPro account is all you need to download tracks, drive, host and race online.
+- The Drive and Race online pages show your TrackPro and Steam accounts at the top. If Steam is closed or nobody is signed in to it, you see that before you press Drive, with a button to open Steam.
+- The game's public server list does not let TrackPro in at the moment. Invites, server addresses, favorites and hosting your own session do not need it.
+- Drag racing: a mode of our own, with a Christmas tree, staging, a rival, bracket racing, 1/8 mile to 1/2 mile, and a time slip after each run. Pick Drag race on the Drive page. Without the free Custom Shaders Patch you get the game's own drag race.
+- Rain, puddles, snow and ice on the Drive page, with rain, snow and studded tires. Puddles pull at the steering wheel, and deep ones can float a tire at speed. Needs the free Custom Shaders Patch. Not for race weekends.
+- Drop a downloaded car, track or livery on any page of TrackPro. You see what is in it, then press Install or Cancel.
+- Drag racing and the weather were tried in the real game with a scripted driver only. Nobody has driven them with a wheel yet: hold the wheel with your thumbs outside the spokes the first time in puddles.
+
+Everything from 2.26.363, 2.26.362, 2.26.361 and 2.26.360 is included, and so are their warnings. None of these have been tried on a real wheel, on a rig or in a race yet:
+
+- Vero Champion, Champion GT and Champion GTR kits in Motion setup: no Vero rig has run on TrackPro yet. Keep the seat empty, a hand on your E-stop and everyone clear the first time. All four lifts move when it homes, on every start.
+- Force feedback from TrackPro comes back sooner after a light hit. Hold the wheel with your thumbs outside the spokes the first time. If it ever snaps or pulls hard after a hit, turn force feedback off in TrackPro and tell us with the bug button.
+- Shakers and motion follow RaceRoom. With a motion rig, keep the seat empty the first time and a hand on your E-stop.
+- Coming from 2.26.356 or older, you also get the motion changes of 2.26.359. Keep the seat empty the first time, a hand on your E-stop, and test each motor from Motion setup. If you turned on Inv to correct Assetto Corsa, ACC or F1, turn it off again. If you depend on your motion rig every day, wait for a later version.
+- If force feedback cuts out on a G PRO, RS50 or G923 for Xbox, turn LEDs off for that wheel.
+
 ## TrackPro V2 2.26.363 - 2026-12-31 (beta)
 
 The Pedals page scrolls as one page again, and throttle, brake and clutch sit side by side. Blip is the same as in 2.26.362 (**Blip v0.322**). Checked in tests and with pretend pedals, not yet with real ones.
