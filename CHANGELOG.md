@@ -1,5 +1,39 @@
 # Changelog
 
+## TrackPro V2 2.26.360 - 2026-12-31 (beta)
+
+Force feedback comes back sooner after a light hit, the Spotter gets new calls, and TrackPro moves your hardware in RaceRoom. Blip is the same as in 2.26.359 (**Blip v0.322**). Checked in thousands of tests. **None of this has been tried on a real wheel, on a rig or in a race yet.**
+
+Force feedback after a hit:
+
+- After any hit over 8 G, TrackPro cuts your wheel to 5% to protect your hands. That always took 2 seconds, also when you were still racing. After a light hit that you drive on from, the force now comes back in a bit under a second.
+- If the car starts to spin within a second of the hit, the force goes away again for the full time.
+- After a big crash, a rollover or a hit that nearly stops the car, it still takes the full 2 seconds. In F1 and BeamNG it always does.
+- For force feedback from TrackPro only. If the game drives your wheel, nothing changes.
+
+Please check this first:
+
+- Hold the wheel with your thumbs outside the spokes. Start with a light hit on a wall that you can drive on from: the force should come back smoothly, with no jerk.
+- Then a tap that turns into a spin, and a hard crash: the wheel should stay light.
+- If the wheel ever snaps or pulls hard after a hit, turn force feedback off in TrackPro and tell us with the bug button, with the time it happened.
+
+Spotter:
+
+- "Stopped car ahead" and "Slow car ahead" in iRacing, rFactor 2 and Le Mans Ultimate.
+- Halfway, ten, five and two laps or minutes to go, and the last lap.
+- Say again: put it on a wheel button or a key, and the Spotter repeats his last call if it is still true.
+- Wait for voice chat: routine calls wait up to 4 seconds while someone talks in Discord, TeamSpeak, Mumble, Steam or a TrackPro voice room. Cars beside you, flags, pit calls and urgent warnings never wait. You can turn it off on the Spotter page.
+
+RaceRoom:
+
+- Shakers, motion, pedal effects, wheel lights and wheel screens now follow RaceRoom. There is nothing to switch on in the game.
+- Nobody has tried it in the game yet. If you have a motion rig, keep the seat empty the first time and a hand on your E-stop.
+- Laps, Blip, the Spotter, the overlays and TrackPro's force feedback don't work in RaceRoom.
+
+Coming from 2.26.356 or older? You also get the motion changes of 2.26.359, which have not been tried on a real rig yet. Before you drive with motion: keep the seat empty the first time, a hand on your E-stop, and test each motor from Motion setup. If you turned on Inv to correct Assetto Corsa, ACC or F1, turn it off again. If you depend on your motion rig every day, wait for a later version.
+
+Everything from 2.26.359 is included. If force feedback cuts out on a G PRO, RS50 or G923 for Xbox, turn LEDs off for that wheel.
+
 ## TrackPro V2 2.26.359 - 2026-12-30 (beta)
 
 A big round of work on motion rigs, on top of 2.26.358. Blip is the same as there (**Blip v0.322**). Checked in thousands of tests with a pretend controller. **None of the motion changes have been tried on a real rig yet.** If you depend on your rig every day, wait for a later version.
